@@ -45,7 +45,7 @@ data inicio - data conclusão
 
 ## 2.5 Modelo e regras na criação de commits
 
-Para uma melhor organização do time foi criado um padrão que deve ser seguido durante a criação de um commit, esse padrão tem com objetivo facilitar o entendimento de quais alterações foram feitas nos trechos de código daquele commit, promovendo velocidade durante a análise de possíveis erros durante o desenvolvimento do projeto.
+Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
 
 O padrão segue o seguinte modelo:
 
