@@ -43,3 +43,36 @@ data inicio - data conclusão
 | :----------: | :------: | :---------: | :--------: | :-------: | :-------: | :------------: | :---------------: |
 |  Home-page   |   Front  |    Facil    |    Baixa   | **_Oque fazer_**: Criar uma tela, em que, o usuário será direcionado quando fizer o login. Essa tela contará com um dashboard centralizado no centro da página, exibindo dados de indicativos gerais sendo possível filtrar os dados por data especifica (inicio - fim), a tela deve possuir um menu de navegação e sua rota deve ser: "/home", qualquer usuário pode acessa-la e seu esquema de cores deve seguir a paleta definida. <br> </br> <hr> **_Restrições_**: Só poderá acessar se estiver logado. <br> </br> <hr> **_Falha_**: 1. Se o dashboard não possuir dados suficientes, exibir uma mensagem de dados insuficientes ao invés de exibir os dados; 2. Se o usuário tiver com a sesão expirada, no próximo evento que for acionado nesta página ele deverá ser direcionado para o Login novamente e os dados da sesão, se estiverem salvos, devem ser limpados. <br> </br> <hr> **_Conteúdo_**: Dashboard e Menu | 1. O usuário é direcionado para essa página assim que faz o login? <br> </br> <hr> 2. A rota "/home" leva para essa página? <br> </br> <hr> 3. O página possuí todos os componentes? <br> </br> <hr> 4. O dashboard consegue filtrar os dados por data? <br> </br> <hr> 5. O dashboard exibe a mensagem de falha no caso de falha? | 21/01/2024 | 21/01/2024
 
+## 2.5 Modelo e regras na criação de commits
+
+Para uma melhor organização do time foi criado um padrão que deve ser seguido durante a criação de um commit, esse padrão tem com objetivo facilitar o entendimento de quais alterações foram feitas nos trechos de código daquele commit, promovendo velocidade durante a análise de possíveis erros durante o desenvolvimento do projeto.
+
+O padrão segue o seguinte modelo:
+
+```
+<tag_do_tipo_do_commit>: <descrição_da_alteração_do_commit>
+```
+
+Segue abaixo as tags e seus respectivos tipos de commit:
+
+| TAG  | TIPO DE COMMIT                   |
+|:----:|:--------------------------------:|
+| func | funcionalidade                   |
+| corr | correção                         |
+| refa | refatoração                      |
+| perf | performance                      |
+| mant | manutenção                       |
+| oper | CI, integração, actions e deploy |
+
+> [!NOTE]
+É possível que o padrão de commits mude, caso haja necessidade. Se isso acontecer, é de suma importância que o modelo e a tabela sejam atualizados.
+
+> **Exemplo**
+
+Realizei uma alteração no código-fonte que adiciona o endpoint de login à aplicação. Portanto, o commit deve seguir o seguinte modelo:
+
+```
+func: Adiciona o endpoint de login
+```
+> [!WARNING]
+Preze pelo espaço entre os dois pontos e a descrição da alteração do commit. Além disso, evite caracteres especiais e acentuações nos commits.
