@@ -1,4 +1,4 @@
-## Padrões de Projeto da Equipe
+## 2.1 - Padrões de Projeto da Equipe
 
 Nesta seção serão abordados os parâmetros e regras de desenvolvimento de projeto da equipe. A grosso modo, será explicado como a equipe se organizou para desenvolver o produto. Essa seção contará com os seguintes temas:
 
@@ -10,7 +10,7 @@ Nesta seção serão abordados os parâmetros e regras de desenvolvimento de pro
 - Regras de review de pull-request;
 - Regras de teste de código;
 
-## Regras na criação de tasks
+## 2.2 - Regras na criação de tasks
 
 A fim de tornar mais dinâmico e eficiente o desenvolvimento, criamos este "padrão de tasks", seu objetivo é servir como um modelo e explanar o porque desse modelo. Primeiramente é válido deixar explicito que a equipe optou por gerenciar as tasks na plataforma do Github, na aba "Projects", logo, tanto regra quanto modelo q serão apresentados, são baseados nesse cotexto.
 
