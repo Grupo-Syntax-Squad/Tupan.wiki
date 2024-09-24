@@ -2,9 +2,9 @@
 Este documento tem a finalidade de assegurar o entendimento do sistema. Dito isto, 
 serão abordados os tópicos: 
 
-- Padrões de Desenvolvimento da Equipe;
-- Configurações de Ambiente;
-- Banco de Dados;
-- Workflows;
-- Deploy;
-- Considerações Finais e Recomendações;
+1. Padrões de Desenvolvimento da Equipe;
+2. Configurações de Ambiente;
+3. Banco de Dados;
+4. Workflows;
+5. Deploy;
+6. Testes
