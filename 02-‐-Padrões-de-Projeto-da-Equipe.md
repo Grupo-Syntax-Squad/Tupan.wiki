@@ -18,17 +18,37 @@ O modelo é o seguinte:
 ``` 
 nome do card - vertente 
 dificuldade - prioridade
-------------------------
-**_Oque fazer_**: inserir o que fazer;
-**_Restrições_**: inserir restrições, se houver;
-**_Falha_**: inserir casos que podem falhar e o que deve acontecer;
-**_Conteúdo_**: inserir o conteúdo a ser exibido ou tratado;
-link para figma (se for task com vertente do front)
-------------------------
-aceitação;
-------------------------
+
+
+### **_Oque fazer_**:
+inserir descrição do que se deve fazer
+### **_Restrições_**: 
+inserir restrições (caso haja)
+### **_Falha_**: 
+inserir falhas possíveis/comuns que devem ser evitadas e como resolve-las (o que o sistema fará caso elas aconteçam).
+### **_Conteúdo_**: 
+conteúdo a ser desenvolvido com este card, pode incluir o conteúdo que precisa ser visto ou acessado.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Aceitação_**:
+- [ ] Inserir um parametro de aceitação para que a task seja dada como concluída e o pull-request seja feito
+caso hajam casos de falhas eles precisam passar pela aceitação
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Apoio_**:
+qualquer material suplementar, que vá ajudar etc.
+
 data inicio - data conclusão
 ```
+
+<details>
+   <summary>Ver Exemplo</summary>
+   Este é um exemplo de como deve ficar o card ao ser aberto
+   
+![image](https://github.com/user-attachments/assets/39c48900-4f9f-40da-a469-a5c94b93abd5)
+   
 * nome do card: É o nome da tarefa, precisa ser o mais simples possível;
 * vertente: Front ou Back;
 * dificuldade: o quão difícil é para a equipe de modo geral, realizar aquela tarefa;
@@ -37,11 +57,7 @@ data inicio - data conclusão
 * aceitação: quando a tarefa pode ser dada como concluída e abrir o pull-request?
 * data inicio e data coclusão: o encarregado da tarefa deve inserir estes valores, quando começar e quando terminar a tarefa;
 
-> exemplo:
-
-| Nome do card | Vertente | Dificuldade | Prioridade | Descrição | Aceitação | Data de Inicio | Data de conclusão | 
-| :----------: | :------: | :---------: | :--------: | :-------: | :-------: | :------------: | :---------------: |
-|  Home-page   |   Front  |    Facil    |    Baixa   | **_Oque fazer_**: Criar uma tela, em que, o usuário será direcionado quando fizer o login. Essa tela contará com um dashboard centralizado no centro da página, exibindo dados de indicativos gerais sendo possível filtrar os dados por data especifica (inicio - fim), a tela deve possuir um menu de navegação e sua rota deve ser: "/home", qualquer usuário pode acessa-la e seu esquema de cores deve seguir a paleta definida. <br> </br> <hr> **_Restrições_**: Só poderá acessar se estiver logado. <br> </br> <hr> **_Falha_**: 1. Se o dashboard não possuir dados suficientes, exibir uma mensagem de dados insuficientes ao invés de exibir os dados; 2. Se o usuário tiver com a sesão expirada, no próximo evento que for acionado nesta página ele deverá ser direcionado para o Login novamente e os dados da sesão, se estiverem salvos, devem ser limpados. <br> </br> <hr> **_Conteúdo_**: Dashboard e Menu | 1. O usuário é direcionado para essa página assim que faz o login? <br> </br> <hr> 2. A rota "/home" leva para essa página? <br> </br> <hr> 3. O página possuí todos os componentes? <br> </br> <hr> 4. O dashboard consegue filtrar os dados por data? <br> </br> <hr> 5. O dashboard exibe a mensagem de falha no caso de falha? | 21/01/2024 | 21/01/2024
+</details>
 
 ## 2.4 Modelo e regras na criação de branches
 
