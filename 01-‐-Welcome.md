@@ -4,5 +4,7 @@ serão abordados os tópicos:
 
 - Padrões de Desenvolvimento da Equipe;
 - Configurações de Ambiente;
-- Descrição de Campos do Banco de Dados;
+- Banco de Dados;
+- Workflows;
+- Deploy;
 - Considerações Finais e Recomendações;
