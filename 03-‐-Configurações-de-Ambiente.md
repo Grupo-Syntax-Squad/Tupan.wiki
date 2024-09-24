@@ -1,4 +1,4 @@
-## 3.1 Requisitos de Software
+## 3.1 Requisitos de Software:
 Para poder fazer alterações e até mesmo rodar o projeto, sem dores de cabeça, você vai precisar ter instalados em sua máquina as tecnologias:
 
 | TECNOLOGIA  | VERSÃO                    |
@@ -9,3 +9,11 @@ Para poder fazer alterações e até mesmo rodar o projeto, sem dores de cabeça
 | PostgreSQL |  16 ou superior            |
 | NPM ou Yarn | 10.8 ou superiores        |
 | Docker | ---- |
+
+## 3.2 Dependências a serem instaladas:
+
+- Typescript
+- NextJS
+- Django
+- TailwindCSS
+- Swagger
