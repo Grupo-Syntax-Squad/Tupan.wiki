@@ -1,10 +1,10 @@
-# 3.1 - Modelo de Dados
+# 4.1 - Modelo de Dados
 
 Este modelo de dados representa um sistema de monitoramento com usuários, medições de parâmetros em estações e alertas configuráveis para certos parâmetros.
 
-## 3.2 - Tabelas e Descrições
+## 4.2 - Tabelas e Descrições
 
-### 3.2.1 - 1. **usuario**
+### 4.2.1 - 1. **usuario**
 Tabela que armazena informações sobre os usuários do sistema.
 
 | Coluna    | Tipo      | Descrição                                             |
@@ -18,7 +18,7 @@ Tabela que armazena informações sobre os usuários do sistema.
 
 ---
 
-### 3.2.2 - 2. **estacao**
+### 4.2.2 - 2. **estacao**
 Tabela que representa as estações que estão sendo monitoradas.
 
 | Coluna        | Tipo      | Descrição                                                 |
@@ -33,7 +33,7 @@ Tabela que representa as estações que estão sendo monitoradas.
 
 ---
 
-### 3.2.3 - 3. **endereco**
+### 4.2.3 - 3. **endereco**
 Tabela que armazena os endereços das estações.
 
 | Coluna        | Tipo      | Descrição                                  |
@@ -51,7 +51,7 @@ Tabela que armazena os endereços das estações.
 
 ---
 
-### 3.2.4 - 4. **tipo_parametro**
+### 4.2.4 - 4. **tipo_parametro**
 Tabela que define os parâmetros monitorados nas estações.
 
 | Coluna      | Tipo        | Descrição                                     |
@@ -66,7 +66,7 @@ Tabela que define os parâmetros monitorados nas estações.
 
 ---
 
-### 3.2.5 - 5. **estacao_parametro**
+### 4.2.5 - 5. **estacao_parametro**
 Tabela de relacionamento entre estações e seus parâmetros.
 
 | Coluna           | Tipo        | Descrição                                          |
@@ -77,7 +77,7 @@ Tabela de relacionamento entre estações e seus parâmetros.
 
 ---
 
-### 3.2.6 - 6. **medicao**
+### 4.2.6 - 6. **medicao**
 Tabela que armazena as medições de parâmetros realizadas nas estações.
 
 | Coluna                | Tipo        | Descrição                                             |
@@ -89,7 +89,7 @@ Tabela que armazena as medições de parâmetros realizadas nas estações.
 
 ---
 
-### 3.2.7 - 7. **alerta**
+### 4.2.7 - 7. **alerta**
 Tabela que armazena os alertas configurados para monitoramento de parâmetros.
 
 | Coluna                    | Tipo        | Descrição                                  |
@@ -102,7 +102,7 @@ Tabela que armazena os alertas configurados para monitoramento de parâmetros.
 
 ---
 
-### 3.2.8 - 8. **historico_alerta**
+### 4.2.8 - 8. **historico_alerta**
 Tabela que armazena o histórico dos alertas gerados.
 
 | Coluna           | Tipo        | Descrição                                      |
@@ -114,7 +114,7 @@ Tabela que armazena o histórico dos alertas gerados.
 
 ---
 
-### 3.3 - Relacionamentos
+### 4.3 - Relacionamentos
 
 - **usuario** e **endereco** têm relacionamentos um-para-muitos com **estacao**.
 - **estacao_parametro** faz a ligação entre **estacao** e **tipo_parametro**.
