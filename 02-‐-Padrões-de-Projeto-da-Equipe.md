@@ -129,11 +129,11 @@ func: Adiciona o endpoint de login
 > [!WARNING]
 Preze pelo espaço entre os dois pontos e a descrição da alteração do commit. Além disso, evite caracteres especiais e acentuações nos commits.
 
-# Padrão de documentação de endpoints para o Swagger
+## 2.6 Padrão de documentação de endpoints para o Swagger
 
 Todo o endpoint do API deve ser documentado através do @extend_schema usado pela biblioteca drf_spectacular para a criação do Schema utilizado no Swagger.
 
-## Padrão de documentação do endpoint
+## 2.6.1 Padrão de documentação do endpoint
 
 Sempre acima da função de cada método do respectivo endpoint deve ser codificado um @extend_schema contendo parameters (se necessário), request (se necessário) e response com o status dos possíveis retornos.
 
