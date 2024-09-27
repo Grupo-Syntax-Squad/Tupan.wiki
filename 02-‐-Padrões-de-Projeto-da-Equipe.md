@@ -133,7 +133,7 @@ Preze pelo espaço entre os dois pontos e a descrição da alteração do commit
 
 Todo o endpoint do API deve ser documentado através do @extend_schema usado pela biblioteca drf_spectacular para a criação do Schema utilizado no Swagger.
 
-## 2.6.1 Padrão de documentação do endpoint
+## 2.7 Padrão de documentação do endpoint
 
 Sempre acima da função de cada método do respectivo endpoint deve ser codificado um @extend_schema contendo parameters (se necessário), request (se necessário) e response com o status dos possíveis retornos.
 
