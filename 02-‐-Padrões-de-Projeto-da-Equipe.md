@@ -128,3 +128,43 @@ func: Adiciona o endpoint de login
 
 > [!WARNING]
 Preze pelo espaço entre os dois pontos e a descrição da alteração do commit. Além disso, evite caracteres especiais e acentuações nos commits.
+
+# Padrão de documentação de endpoints para o Swagger
+
+Todo o endpoint do API deve ser documentado através do @extend_schema usado pela biblioteca drf_spectacular para a criação do Schema utilizado no Swagger.
+
+## Padrão de documentação do endpoint
+
+Sempre acima da função de cada método do respectivo endpoint deve ser codificado um @extend_schema contendo parameters (se necessário), request (se necessário) e response com o status dos possíveis retornos.
+
+> Exemplo:
+```python
+from .models import User
+from .serializers import UserSerializer
+from rest_framework.views import APIView
+from rest_framework.response import Response
+from rest_framework import status
+from drf_spectacular.utils import extend_schema
+
+class UserViewSet(APIView)
+@extend_schema(
+    responses={
+        200: UserSerializer(many=True),
+        400: OpenApiResponse(
+            description="Bad Request",
+            examples={
+                "application/json": {
+                    "message": "Erro ao listar usuários"
+                }
+            }
+        )
+    }
+)
+def get(self, request, format=None):
+    try:
+        users = User.objects.all()
+        serializer = UserSerializer(users, many=True)
+        return Response(serializer, status=status.HTTP_200_OK)
+    except:
+        return Response({'message': 'Erro ao listar usuários'}, status=status.HTTP_400_BAD_REQUEST)
+```
