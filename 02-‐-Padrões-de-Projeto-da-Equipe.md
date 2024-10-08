@@ -110,7 +110,7 @@ Você pode criar a task de modo manual, abrindo um draft no board e depois conve
 <hr>
 <br>
 
-## 2.4 Modelo e regras na criação de branches
+## 2.3 Modelo e regras na criação de branches
 
 Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um padrão ao criar novas branches, as mesmas levam o tipo, o título, e o id da task que está no scrum board.
 
@@ -148,7 +148,7 @@ Evite caracteres especiais e acentuações nas branches.
 <hr>
 <br>
 
-## 2.5 Modelo e regras na criação de commits
+## 2.4 Modelo e regras na criação de commits
 
 Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
 
@@ -186,7 +186,7 @@ Preze pelo espaço entre os dois pontos e a descrição da alteração do commit
 <hr>
 <br>
 
-## 2.6 Padrão de documentação de endpoints para o Swagger
+## 2.5 Padrão de documentação de endpoints para o Swagger
 
 Todo o endpoint do API deve ser documentado através do @extend_schema usado pela biblioteca drf_spectacular para a criação do Schema utilizado no Swagger.
 
@@ -224,7 +224,7 @@ def get(self, request, format=None):
         return Response({'message': 'Erro ao listar usuários'}, status=status.HTTP_400_BAD_REQUEST)
 ```
 
-## 2.7 Modelo e regras de pull-request
+## 2.6 Modelo e regras de pull-request
 
 O pull-request deve ser aberto assim que todos os requisitos pedidos no card estiverem validados, ou seja, efetivamente quando a tarefa estiver feita. Ao abrir o pull-request certifique-se de que a "base"; seja a main e aquela que será comparada seja a branch em questão.
 O padrão de nome para o pull-request não está bem definido, pois é abstrato, mas recomendamos utilizar o próprio nome da branch. Não é obrigatório inserir uma descrição para o pull-request, mas é interessante colocar a seguinte descrição:
