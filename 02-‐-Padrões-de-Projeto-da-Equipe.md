@@ -224,6 +224,9 @@ def get(self, request, format=None):
         return Response({'message': 'Erro ao listar usuários'}, status=status.HTTP_400_BAD_REQUEST)
 ```
 
+<hr>
+<br>
+
 ## 2.6 Modelo e regras de pull-request
 
 O pull-request deve ser aberto assim que todos os requisitos pedidos no card estiverem validados, ou seja, efetivamente quando a tarefa estiver feita. Ao abrir o pull-request certifique-se de que a "base"; seja a main e aquela que será comparada seja a branch em questão.
@@ -237,4 +240,4 @@ isso irá concluir automaticamente a task assim que o pull request for aprovado 
 
 ![image](https://github.com/user-attachments/assets/d9779602-f1d3-4df2-bee7-c4704b84da6b)
 
-por fim, você precisará que alguém faça o review, obviamente, você mesmo pode fazer o review, mas isso não é indicado, peça para alguém que o faça, indique alguém ou avise no grupo que precisa que alguém faça o review.
+por fim, você precisará que alguém faça o review, obviamente, você mesmo pode fazer o review, mas isso não é indicado, peça para alguém que o faça, indique alguém ou avise no grupo que precisa que alguém faça o review. Assim que o pull-request for aprovado, não se esqueça de atualizar a release do repositório, seja ele do front ou do backend.
