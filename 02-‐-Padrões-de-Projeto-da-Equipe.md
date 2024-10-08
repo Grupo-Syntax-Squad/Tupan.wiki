@@ -10,6 +10,9 @@ Nesta seção serão abordados os parâmetros e regras de desenvolvimento de pro
 - Regras de review de pull-request;
 - Regras de teste de código;
 
+<hr>
+<br>
+
 ## 2.2 - Regras na criação de tasks
 
 A fim de tornar mais dinâmico e eficiente o desenvolvimento, criamos este "padrão de tasks", seu objetivo é servir como um modelo e explanar o porque desse modelo. Primeiramente é válido deixar explicito que a equipe optou por gerenciar as tasks na plataforma do Github, na aba "Projects", logo, tanto regra quanto modelo q serão apresentados, são baseados nesse cotexto.
@@ -60,6 +63,52 @@ data inicio - data conclusão
 
 </details>
 
+Você pode criar a task de modo manual, abrindo um draft no board e depois convertendo em issue e preenchendo os campos nescessários... ou pode fazer da seguinte maneira:
+
+<details>
+     <summary>Ver exemplo de como abrir uma task</summary>
+
+### Comece indo até a aba: "Issues"
+
+![image](https://github.com/user-attachments/assets/5efd1f52-88c5-4ef2-a9c8-a1c429d54191)
+
+### Depois selecione para criar uma nova Issue.
+
+![image](https://github.com/user-attachments/assets/322280a2-e300-41bf-85d7-898f0f68edc5)
+
+### Selecione a opção de "Get started"
+
+![image](https://github.com/user-attachments/assets/11c3af5f-a67d-4837-9c24-74c228ba54e2)
+
+### Ele irá criar a partir de um template, uma nova issue:
+
+![image](https://github.com/user-attachments/assets/4c3c0e5d-ba8a-4851-8ff9-06434dd35598)
+
+### É muito importante que você linque a issue no project correto:
+
+![image](https://github.com/user-attachments/assets/605b0d6e-4d34-4d97-b3f3-1b2220ef1ab7)
+
+### preencha os campos e clique em "submit new issue". Com tudo configurado, você irá linkar essa Issue a uma branch no repositorio correto:
+
+![image](https://github.com/user-attachments/assets/bfb9957e-f5e1-4666-bf33-49140764825b)
+
+### No caso escolha entre o front e o back, neste exemplo vou escolher o front... Com o repositório, selecionado, vamos na opção create a branch:
+
+![image](https://github.com/user-attachments/assets/25b348d8-8655-4fb7-823a-1956331599b7)
+
+### Por fim confiure a branch corretamente, por exemplo, seu nome estará fora do padrão, arrume-o, certifiquesse que a opção: "checkout locally" está marcada e que o repositório está correto, por fim, clique em "create branch"
+
+![image](https://github.com/user-attachments/assets/9540be3f-ab52-47c0-be8b-229eef4373d9)
+
+### Por fim, arrume a posição no board desse card, pois ele estará em um uma tabela de "No status", mova ele para sua aba correta.
+
+![image](https://github.com/user-attachments/assets/2527bf4e-a77c-4b1d-b28c-00a1a50a599f)
+
+</details>
+
+<hr>
+<br>
+
 ## 2.4 Modelo e regras na criação de branches
 
 Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um padrão ao criar novas branches, as mesmas levam o tipo, o título, e o id da task que está no scrum board.
@@ -95,6 +144,9 @@ No Scrum Board existe a task 'swagger' de id 1. Portanto, a nomeação da branch
 > [!WARNING]
 Evite caracteres especiais e acentuações nas branches.
 
+<hr>
+<br>
+
 ## 2.5 Modelo e regras na criação de commits
 
 Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
@@ -129,6 +181,9 @@ func: adicionar o endpoint de login
 
 > [!WARNING]
 Preze pelo espaço entre os dois pontos e a descrição da alteração do commit. Além disso, evite caracteres especiais e acentuações nos commits.
+
+<hr>
+<br>
 
 ## 2.6 Padrão de documentação de endpoints para o Swagger
 
