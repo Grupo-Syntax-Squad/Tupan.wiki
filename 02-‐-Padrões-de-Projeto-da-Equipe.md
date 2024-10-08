@@ -47,7 +47,8 @@ data inicio - data conclusão
    <summary>Ver Exemplo</summary>
    Este é um exemplo de como deve ficar o card ao ser aberto
    
-![image](https://github.com/user-attachments/assets/39c48900-4f9f-40da-a469-a5c94b93abd5)
+![image](https://github.com/user-attachments/assets/18c20278-9322-497b-b468-2612baf0839b)
+
    
 * nome do card: É o nome da tarefa, precisa ser o mais simples possível;
 * vertente: Front ou Back;
@@ -66,7 +67,7 @@ Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um
 O padrão segue o seguinte modelo:
 
 ```
-tag_do_tipo_da_branch/descricao-id_da_task
+id_da_task-tag_do_tipo_da_branch/descricao
 ```
 
 Segue abaixo as tags e seus respectivos tipos de branch:
@@ -88,7 +89,7 @@ Segue abaixo as tags e seus respectivos tipos de branch:
 No Scrum Board existe a task 'swagger' de id 1. Portanto, a nomeação da branch deve seguir próxima do seguinte modelo:
 
 ```
-func/swagger-1
+1-func/swagger
 ```
 
 > [!WARNING]
@@ -123,7 +124,7 @@ Segue abaixo as tags e seus respectivos tipos de commit:
 Realizei uma alteração no código-fonte que adiciona o endpoint de login à aplicação. Portanto, o commit deve seguir o seguinte modelo:
 
 ```
-func: Adiciona o endpoint de login
+func: adicionar o endpoint de login
 ```
 
 > [!WARNING]
