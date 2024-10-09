@@ -25,13 +25,16 @@ Este documento tem como finalidade:
 
 O sistema utiliza o PostgreSQL como SGBD. Abaixo estão as principais tabelas e seus relacionamentos:
 
-- **Tabelas Principais:**
+- **Tabelas:**
   - `usuario`: Armazena os dados dos usuários do sistema.
   - `estacao`: Representa as estações monitoradas.
+  - `endereco`: Armazena as informações de localização da estação.
+  - `tipo_parametro`: Tabela dedicada a armazenar informações referentes a cada parâmetro que será assosiado a estação.
+  - `categoria`: Registra as categorias de parâmetros. Ex.: Temperatura ºC, Vento Km/h, etc. 
   - `medicao`: Guarda as medições de parâmetros feitos nas estações.
-- **Relacionamentos:**
-  - `estacao_parametro`: Tabela intermediária entre `estacao` e `tipo_parametro`.
-  - `alerta`: Configurações de alertas baseados em medições.
+  - `estacao_parametro`: Tabela intermediária entre `estacao` e `tipo_parametro` responsável em relacionar essas partes do sistema.
+  - `alerta`: Configurações de alertas baseados em medições, separados por estação e parâmetro.
+  - `historico_alerta`: Registra as ocorrências de medições que satisfazem as condições definidas em alerta. 
 
 Para uma descrição detalhada do modelo de dados, consulte a [seção de Banco de Dados](#modelo-de-dados).
 
@@ -45,7 +48,6 @@ Utilizamos GitHub Actions para realizar a integração contínua (CI) e deploy c
 
 Adotamos uma estratégia robusta de testes para garantir a qualidade do software. Nossos testes incluem:
 
-- **Testes Unitários:** Garantem que cada componente individual funcione como esperado.
-- **Testes de Integração:** Verificam se os diferentes módulos funcionam juntos corretamente.
-- **Cobertura de Código:** A cobertura mínima de código nos testes deve ser de 80%.
+- **Testes Unitários:** Garantem que cada componente individual funcione como esperado. Deve ser desenvolvido por cada desenvolvedor ao término de cada task e antes de ser aberto o Pull request
+- **Testes de Integração:** Verificam se os diferentes módulos funcionam juntos corretamente. Deve ser escrito por um testador responsável pelo processo de testes do software.
 - **Execução Automática:** Os testes são automaticamente executados em cada `push` e `pull_request`.
