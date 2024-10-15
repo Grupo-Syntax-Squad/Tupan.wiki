@@ -16,8 +16,8 @@ O Docker permite criar contêineres que isolam a aplicação e suas dependência
 
 Em conjunto, essas tecnologias oferecem um ambiente robusto, seguro e escalável, com uma infraestrutura gerenciada pela AWS, a confiabilidade do Linux, a eficiência do Django e a flexibilidade do Docker.
 
-## Acesso à máquina AWS via terminal
-Acesse a máquina remota (AWS) onde o projeto está hospedado.
+## Acesso à máquina AWS
+Acesse a máquina remota (AWS) onde o projeto está hospedado via terminal.
 No seu terminal local, execute:
 ```bash
 ssh -i "caminho/para/sua_chave.pem" user@ip-da-maquina
