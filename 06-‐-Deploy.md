@@ -1,4 +1,22 @@
-### Acesso à máquina AWS via terminal
+## Motivações
+
+Para o deploy do projeto, a escolha de tecnologias como AWS, Linux, Django e Docker é estratégica, garantindo escalabilidade, segurança e eficiência, especialmente considerando que o cliente já possui familiaridade com Linux. Vamos aos pontos principais:
+
+### **AWS (Amazon Web Services)**
+A AWS é uma plataforma em nuvem líder no mercado, oferecendo uma infraestrutura robusta e escalável. Com ela, podemos facilmente aumentar ou reduzir recursos de acordo com a demanda do projeto, pagando apenas pelo que for utilizado. Além disso, a AWS oferece uma ampla gama de serviços, como gerenciamento de banco de dados e redes virtuais, que podem ser integrados para aprimorar o desempenho e a segurança do sistema.
+
+### **Linux**
+Como o cliente já utiliza Linux, a escolha desse sistema operacional como base no servidor traz vantagens claras. O Linux é conhecido por sua estabilidade, segurança e flexibilidade, permitindo total controle do ambiente de desenvolvimento e produção. Além disso, a compatibilidade com diversas ferramentas de código aberto, como Docker e Django, é um benefício que facilita a manutenção e a configuração da aplicação.
+
+### **Django**
+O Django é um framework web de alto nível para Python, ideal para desenvolver aplicações rapidamente, com foco em segurança e escalabilidade. Ele vem com várias funcionalidades integradas, como autenticação e proteção contra ataques comuns, o que acelera o desenvolvimento e reduz o risco de vulnerabilidades. Django é amplamente utilizado por grandes empresas, sendo uma escolha sólida para garantir uma aplicação performática e segura.
+
+### **Docker**
+O Docker permite criar contêineres que isolam a aplicação e suas dependências, garantindo que o ambiente de desenvolvimento seja idêntico ao de produção. Isso reduz a probabilidade de erros causados por inconsistências entre diferentes ambientes. Além disso, com Docker, podemos gerenciar a aplicação, o banco de dados e, futuramente, o frontend de forma independente, facilitando atualizações, escalabilidade e manutenção do sistema.
+
+Em conjunto, essas tecnologias oferecem um ambiente robusto, seguro e escalável, com uma infraestrutura gerenciada pela AWS, a confiabilidade do Linux, a eficiência do Django e a flexibilidade do Docker.
+
+## Acesso à máquina AWS via terminal
 Acesse a máquina remota (AWS) onde o projeto está hospedado.
 No seu terminal local, execute:
 ```bash
