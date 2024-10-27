@@ -12,8 +12,16 @@ Para poder fazer alterações e até mesmo rodar o projeto, sem dores de cabeça
 
 ## 3.2 Dependências a serem instaladas:
 
-- Typescript
-- NextJS
-- Django
-- TailwindCSS
-- Swagger
+### Front-end
+- **TypeScript**
+- **Next.js**
+- **Tailwind CSS**
+
+### Back-end
+- **Django**
+- **Django REST Framework**
+- **drf-spectacular** (para documentação da API)
+- **django-cors-headers** (para lidar com CORS)
+- **psycopg2** 2.9.9 (conexão com PostgreSQL)
+- **python-dotenv** (para carregar variáveis de ambiente)
+- **Swagger** (para documentação da API)
