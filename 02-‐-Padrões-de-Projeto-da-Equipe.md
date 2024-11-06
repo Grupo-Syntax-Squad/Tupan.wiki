@@ -112,7 +112,8 @@ Você pode criar a task de modo manual, abrindo um draft no board e depois conve
 
 ## 2.3 - Fluxo de desenvolvimento
 
-Para garantir uma organização eficiente e coerente entre os membros da equipe, seguimos um fluxo de desenvolvimento específico. Cada etapa é seguida de forma que o trabalho se mantenha linear e bem estruturado. Para mais detalhes, veja a criação da [branch](#25---modelo-e-regras-na-criação-de-branches).
+Para garantir uma organização eficiente e coerente entre os membros da equipe, seguimos um fluxo de desenvolvimento específico. Cada etapa é seguida de forma que o trabalho se mantenha linear e bem estruturado. Seguimos o seguinte fluxo: criação da [branch](#25---modelo-e-regras-na-criação-de-branches), [Testes de código](#24--regras-de-teste-de-código), [modelo e regras de commits](#26---modelo-e-regras-na-criação-de-commits), [padrão de documentação de endpoints para o Swagger](#27---padrão-de-documentação-de-endpoints-para-o-swagger) (quando necessário) e [modelo e regras de pull-request](#28---modelo-e-regras-de-pull-request)
+
 
 <hr>
 <br>
