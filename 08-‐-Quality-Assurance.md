@@ -1,0 +1,1 @@
+escrever sobre a qualidade do código (QA)
