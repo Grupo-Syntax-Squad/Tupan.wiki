@@ -2,21 +2,21 @@
 
 Nesta seção serão abordados os parâmetros e regras de desenvolvimento de projeto da equipe. A grosso modo, será explicado como a equipe se organizou para desenvolver o produto. Essa seção contará com os seguintes temas:
 
-- Modelo e regras na criação de tasks;
-- Regras para Aceitação de tasks;
-- Modelo e regras de branch;
-- Modelo e regras de commits;
-- Padrão de documentação de endpoints para o Swagger
-- Modelo e regras de pull-request;
-- Regras de review de pull-request;
-- Regras de teste de código;
+- [Modelo e regras na criação de tasks](#22---regras-na-criação-de-tasks)
+- [Fluxo de desenvolvimento](#23---fluxo-de-desenvolvimento)
+- [Regras de teste de código](#24---regras-de-teste-de-código)
+- [Modelo e regras de branch](#25---modelo-e-regras-na-criação-de-branches)
+- [Modelo e regras de commits](#26---modelo-e-regras-na-criação-de-commits)
+- [Padrão de documentação de endpoints para o Swagger](#27---padrão-de-documentação-de-endpoints-para-o-swagger)
+- [Modelo e regras de pull-request](#28---modelo-e-regras-de-pull-request)
+- [Regras de review de pull-request](#29---regras-de-review-de-pull-request)
 
 <hr>
 <br>
 
 ## 2.2 - Regras na criação de tasks
 
-A fim de tornar mais dinâmico e eficiente o desenvolvimento, criamos este "padrão de tasks", seu objetivo é servir como um modelo e explanar o porque desse modelo. Primeiramente é válido deixar explicito que a equipe optou por gerenciar as tasks na plataforma do Github, na aba "Projects", logo, tanto regra quanto modelo q serão apresentados, são baseados nesse cotexto.
+A fim de tornar mais dinâmico e eficiente o desenvolvimento, criamos este "padrão de tasks", seu objetivo é servir como um modelo e explanar o porque desse modelo. Primeiramente é válido deixar explicito que a equipe optou por gerenciar as tasks na plataforma do Github, na aba "Projects", logo, tanto regra quanto modelo q serão apresentados, são baseados nesse contexto.
 
 O modelo é o seguinte:
 ``` 
@@ -110,7 +110,21 @@ Você pode criar a task de modo manual, abrindo um draft no board e depois conve
 <hr>
 <br>
 
-## 2.3 Modelo e regras na criação de branches
+## 2.3 - Fluxo de desenvolvimento
+
+Para garantir uma organização eficiente e coerente entre os membros da equipe, seguimos um fluxo de desenvolvimento específico. Cada etapa é seguida de forma que o trabalho se mantenha linear e bem estruturado. Para mais detalhes, veja a criação da [branch](#25---modelo-e-regras-na-criação-de-branches).
+
+<hr>
+<br>
+
+## 2.4 - Regras de teste de código
+
+O teste de código é uma etapa essencial para garantir a qualidade do projeto. Definimos regras que devem ser seguidas para criação e execução de testes. Cada desenvolvedor é responsável por  escrever o teste após o desenvolvimento de cada funcionalidade e também por testar seu código manualmente e assegurar que ele funcione como o esperado e não afete outras áreas do sistema.
+
+<hr>
+<br>
+
+## 2.5 Modelo e regras na criação de branches
 
 Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um padrão ao criar novas branches, as mesmas levam o tipo, o título, e o id da task que está no scrum board.
 
@@ -148,7 +162,7 @@ Evite caracteres especiais e acentuações nas branches.
 <hr>
 <br>
 
-## 2.4 Modelo e regras na criação de commits
+## 2.6 Modelo e regras na criação de commits
 
 Para melhor organização do time, foi criado um padrão que deve ser seguido na criação de commits. Esse padrão tem como objetivo facilitar o entendimento das alterações feitas nos trechos de código, promovendo agilidade na rastreabilidade de possíveis erros durante o desenvolvimento do projeto.
 
@@ -186,7 +200,7 @@ Preze pelo espaço entre os dois pontos e a descrição da alteração do commit
 <hr>
 <br>
 
-## 2.5 Padrão de documentação de endpoints para o Swagger
+## 2.7 Padrão de documentação de endpoints para o Swagger
 
 Todo o endpoint do API deve ser documentado através do @extend_schema usado pela biblioteca drf_spectacular para a criação do Schema utilizado no Swagger.
 
@@ -227,7 +241,7 @@ def get(self, request, format=None):
 <hr>
 <br>
 
-## 2.6 Modelo e regras de pull-request
+## 2.8 Modelo e regras de pull-request
 
 O pull-request deve ser aberto assim que todos os requisitos pedidos no card estiverem validados, ou seja, efetivamente quando a tarefa estiver feita. Ao abrir o pull-request certifique-se de que a "base"; seja a main e aquela que será comparada seja a branch em questão.
 O padrão de nome para o pull-request não está bem definido, pois é abstrato, mas recomendamos utilizar o próprio nome da branch. Não é obrigatório inserir uma descrição para o pull-request, mas é interessante colocar a seguinte descrição:
@@ -240,4 +254,12 @@ isso irá concluir automaticamente a task assim que o pull request for aprovado 
 
 ![image](https://github.com/user-attachments/assets/d9779602-f1d3-4df2-bee7-c4704b84da6b)
 
-por fim, você precisará que alguém faça o review, obviamente, você mesmo pode fazer o review, mas isso não é indicado, peça para alguém que o faça, indique alguém ou avise no grupo que precisa que alguém faça o review. Assim que o pull-request for aprovado, não se esqueça de atualizar a release do repositório, seja ele do front ou do backend.
+<br>
+
+## 2.9 - Regras de review de pull-request
+
+O processo de revisão é importante para manter a qualidade e consistência do código. Para cada pull-request, um membro da equipe deve revisá-lo, garantindo que o código esteja em conformidade com as regras e padrões estabelecidos e validando o impacto das alterações. É recomendável que a revisão seja feita por um desenvolvedor que não participou da implementação inicial para evitar viés e trazer uma perspectiva externa.
+
+<hr>
+
+Assim que o pull-request for aprovado, não se esqueça de atualizar a release do repositório, seja ele do front ou do backend.
