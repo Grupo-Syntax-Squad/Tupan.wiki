@@ -1,3 +1,1 @@
-## glossário:
-## front-end: 
-## back-end:
+Desenvolvido pela equipe: SyntaxSquad, composta por alunos do 4º semestre, do tecnólogo em Desenvolvimento de Software Multiplataforma, na FATEC Profº Jessen Vidal - São José dos Campos, SP, 2024
