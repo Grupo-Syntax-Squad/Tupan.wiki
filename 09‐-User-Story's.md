@@ -385,21 +385,20 @@
 **DOR**
 
 - API ou serviço de integração para recebimento de dados das estações funcional.
-- Critérios de aceitação definidos para a visualização dos dados.
+
+***Critérios de Aceitação:***
+
+- [ ] O sistema deve ser capaz de receber todos os dados das estações automaticamente a cada 15 minutos.
+- [ ] Deve haver validação para garantir que os dados recebidos sejam consistentes com os parâmetros configurados.
+- [ ] Dados inválidos devem ser rejeitados.
+- [ ] Caso nenhum dado chegue no momento esperado, devemos disparar uma log para que o adm seja reportado sobre isso, a fim de garantir a integridade dos dados.
 
 **DOD**
 
 - Dados das estações são recebidos corretamente no sistema.
 - Mensagens de erro implementadas para problemas na integração.
 - Testes unitários cobrem a integração com o backend.
-- Testes de aceitação validaram o recebimento de dados em diferentes cenários.
-
-### Critérios de Aceitação:
-
-- [ ] O sistema deve ser capaz de receber todos os dados das estações automaticamente a cada 15 minutos.
-- [ ] Deve haver validação para garantir que os dados recebidos sejam consistentes com os parâmetros configurados.
-- [ ] Dados inválidos devem ser rejeitados.
-- [ ] Caso nenhum dado chegue no momento esperado, devemos disparar uma log para que o adm seja reportado sobre isso, a fim de garantir a integridade dos dados.  
+- Testes de aceitação validaram o recebimento de dados em diferentes cenários.  
 
 ---
 
@@ -408,7 +407,13 @@
 **DOR**
 
 - Regras de processamento dos dados documentadas.
-- Critérios de aceitação claros para as transformações.
+
+***Critérios de Aceitação:***
+
+- [ ] Dados recebidos devem ser processados para remover inconsistências e estruturar a informação.
+- [ ] Os dados tratados devem estar disponíveis para visualização e análise.
+- [ ] Todos os dados devem passar por validação para garantir que os mesmos vieram com a unidade de medida correta.
+- [ ] Todos os dados devem realizar a verificação se é necessário utilizar algum fator de conversão ou offset. 
 
 **DOD**
 
@@ -416,13 +421,6 @@
 - Logs de erros implementados para problemas de processamento.
 - Testes unitários validam a lógica de transformação dos dados.
 - Testes de aceitação realizados com diferentes cenários de entrada.
-
-### Critérios de Aceitação:
-
-- [ ] Dados recebidos devem ser processados para remover inconsistências e estruturar a informação.
-- [ ] Os dados tratados devem estar disponíveis para visualização e análise.
-- [ ] Todos os dados devem passar por validação para garantir que os mesmos vieram com a unidade de medida correta.
-- [ ] Todos os dados devem realizar a verificação se é necessário utilizar algum fator de conversão ou offset. 
 
 ---
 
@@ -479,7 +477,7 @@
 - [ ] Menus e navegação funcionam de forma intuitiva e fluida.
 - [ ] Mensagens de erro e feedbacks de navegação são claros.
 
-### DOD
+**DOD**
 
 - Menus de navegação testados e funcionando corretamente.
 - Feedback de navegação claro e fácil de entender.
