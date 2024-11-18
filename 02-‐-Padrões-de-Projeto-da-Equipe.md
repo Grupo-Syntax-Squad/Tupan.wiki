@@ -129,6 +129,18 @@ O teste de código é uma etapa essencial para garantir a qualidade do projeto. 
 
 Para uma melhor rastreabilidade e análise das tasks realizadas, foi definido um padrão ao criar novas branches, as mesmas levam o tipo, o título, e o id da task que está no scrum board.
 
+## 2.5.1 Git Flow
+
+O Git Flow é um modelo, uma estratégia ou, ainda, um fluxo de trabalho muito utilizado por equipes de desenvolvimento de software. Ele se destaca por auxiliar na organização do versionamento de códigos. O Git Flow é recomendado para projetos que utilizam versionamento semântico (semantic versioning) ou que precisam oferecer suporte a várias versões de seu software.
+
+Segundo o próprio autor, Vincent Driessen, se o projeto exige entrega contínua, como normalmente ocorre em projetos, este modelo não é recomendado para esse tipo de cenário. Porque geralmente com o Git Flow são geradas branches de longa duração e branches de longa duração atrapalham a entrega contínua.
+
+A equipe optou pela utilização do Git Flow pois existe uma grande quantidade de pessoas “commitando” dentro de um repositório, e o projeto possuí um ciclo de entrega agendada.
+
+![image](https://github.com/user-attachments/assets/d27f8ac3-38f9-4ba5-b921-6bd6fb9516cf)
+
+Siga os passos para utilizar o git-flow:
+
 O padrão segue o seguinte modelo:
 
 ```
