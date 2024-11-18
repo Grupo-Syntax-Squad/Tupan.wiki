@@ -570,3 +570,91 @@
 - Logs de deploy e notificações de status funcionando corretamente.
 - Testes automatizados executados antes e após o deploy.
 - Testes de aceitação realizados com sucesso em ambiente de homologação.
+
+---
+
+### US27: Testes Unitários no Front-End
+
+**DOR**  
+- Ferramentas de teste configuradas (Jest).  
+- Componentes interativos da interface implementados.  
+- Casos de uso e fluxos de interação detalhados e aprovados.  
+
+**Critérios de Aceitação**  
+- Testar cliques em botões para verificar se ações esperadas são disparadas corretamente.  
+- Garantir que múltiplos cliques em botões não causem comportamentos indesejados.  
+- Verificar submissões de formulários, incluindo validação de campos obrigatórios.  
+- Testar interação com elementos como dropdowns, sliders e checkboxes.  
+- Garantir que modais abrem, fecham e executam ações internas corretamente.  
+- Assegurar que mudanças no estado da aplicação após interações ocorrem conforme esperado.  
+
+**DOD**  
+- Testes unitários escritos e executados com Jest.  
+- Cobertura de testes inclui os componentes interativos de maior relevância.  
+- Pull request enviado com descrição clara dos cenários testados.  
+- Testes aprovados no pipeline de integração contínua.  
+
+---
+
+### US28: Testes de Integração no Front-End
+
+**DOR**  
+- Conexão do front-end com o back-end configurada.  
+- Fluxos principais de integração entre a interface e a API documentados no Swagger.  
+- Configuração de mocks ou servidores de teste para simular respostas da API.  
+
+**Critérios de Aceitação**  
+- Testar chamadas API para validar que os dados enviados e recebidos estão corretos.  
+- Garantir que componentes do front-end lidam adequadamente com respostas bem-sucedidas e erros da API.  
+- Verificar que fluxos principais, como listagem de itens e envio de formulários, estão funcionando de ponta a ponta.  
+- Simular cenários de erro, como tempo limite ou dados inválidos retornados pela API.  
+
+**DOD**  
+- Testes de integração escritos e executados com Jest.  
+- Relatórios de cobertura para fluxos de integração estão disponíveis.  
+- Mock API configurada e integrada nos testes.  
+- Testes aprovados no pipeline de integração contínua.  
+- Pull request enviado com detalhes dos cenários de integração testados.  
+
+---
+
+### US29: Testes Unitários no Back-End
+
+**DOR**  
+- Ferramentas de teste configuradas (Pytest).  
+- Principais endpoints e funcionalidades do back-end implementados.  
+- Casos de uso documentados com base nas especificações da API.  
+
+**Critérios de Aceitação**  
+- Testar endpoints para validar entrada e saída de dados corretamente.  
+- Garantir que regras de negócio são validadas (e.g., dados obrigatórios, formatos válidos).  
+- Simular cenários de erro para garantir tratamento adequado de exceções.  
+- Verificar que funções auxiliares e métodos utilizados no back-end estão funcionando como esperado.  
+
+**DOD**  
+- Testes unitários escritos e executados com Pytest.  
+- Cobertura de testes alcança todas as funcionalidades críticas do back-end.  
+- Relatório de cobertura de código está disponível e aprovado.  
+- Testes passam em todos os cenários no pipeline de integração contínua.  
+- Pull request enviado com descrição detalhada dos testes implementados.  
+
+---
+
+### US30: Testes de Integração no Back-End
+
+**DOR**  
+- Ferramentas de teste configuradas (Pytest).  
+- Endpoints documentados no Swagger.  
+- Banco de dados de teste configurado e operacional.  
+
+**Critérios de Aceitação**  
+- Testar fluxos principais que envolvem interação com o banco de dados e APIs externas.  
+- Garantir que todos os endpoints funcionam conforme esperado nos cenários principais.  
+- Verificar cenários de erro, como dados inválidos e falhas de comunicação com serviços externos.  
+
+**DOD**  
+- Testes de integração escritos e executados com Pytest.  
+- Cobertura de testes inclui os principais endpoints e fluxos principais.  
+- Banco de dados de teste limpa e restaura os dados corretamente após cada execução.  
+- Relatório de testes de integração disponível e aprovado.  
+- Pull request enviado com detalhes dos cenários de integração testados.  
