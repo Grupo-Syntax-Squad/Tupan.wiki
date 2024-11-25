@@ -1,8 +1,12 @@
 ## 7.1 - Como escrever um bom teste
 Um bom teste deve abrangir as possibilidades de falha e acerto de do trecho testado, considerando as possibilidades e restrições descritas na tarefa, de forma que garanta a acertividade e verifique o respeito as retrições.
 O teste unitário sempre deve ser sobre a menor unidade possível, o metódo.
-Para o backend o testes deve ser feito em cada método envolvido no desenvolvimento da task.
-Para o frontend o teste deve envolver todos os módulos que contém lógica.
+Para o backend:
+- Os testes devem cobrir cada método envolvido no desenvolvimento da task.
+- Os testes devem ser armazenados na pasta de tests dentro da pasta do app envolvido na atividade
+Para o frontend:
+- Os teste deve envolver todos os módulos que contém lógica.
+- Os testes devem ser armazenados na pasta de tests dentro de uma subpasta referente ao módulo envolvido.
 
 ## 7.2 - Quem cria os teste e quem os executa e quando?
 
