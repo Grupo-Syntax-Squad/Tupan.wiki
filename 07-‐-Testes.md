@@ -1,135 +1,142 @@
 # Documentação de Testes
 
-## 7.1 - Como escrever um bom teste
+## 7.1 O que são os Testes de Software
 
-Um bom teste deve abranger todas as possibilidades de falha e acerto do trecho testado, considerando as condições e restrições descritas na tarefa. Seu objetivo principal é garantir a assertividade do comportamento esperado e verificar o cumprimento das restrições definidas.
+Os testes de software consistem em um conjunto de práticas destinadas a verificar, validar e avaliar a qualidade de um sistema ou aplicação. O objetivo principal é identificar defeitos ou inconsistências no software antes de sua entrega ao usuário final, assegurando que ele funcione conforme o esperado.
 
-### Princípios gerais:
-- O **teste unitário** deve focar na menor unidade de código possível, geralmente um único método.
-- O **teste de integração** deve verificar a interação entre diferentes partes do sistema, como módulos, APIs ou serviços, garantindo que funcionem corretamente em conjunto.
+De modo geral, os testes de software são classificados em três principais categorias:
 
-### Para o backend:
-- Os testes devem cobrir cada método e fluxo envolvido no desenvolvimento da tarefa.
-- Devem validar interações entre serviços internos e externos (como APIs ou bancos de dados).
-- Os testes devem ser armazenados na pasta `tests` dentro da pasta do app relacionado à atividade.
+- **Testes Funcionais**: Verificam se o software atende aos requisitos especificados, validando funcionalidades específicas do sistema.
+- **Testes Não Funcionais**: Avaliam aspectos como desempenho, escalabilidade, usabilidade e segurança, que não estão diretamente ligados às funcionalidades, mas são cruciais para a qualidade geral do software.
+- **Testes de Manutenção**: Garantem que alterações no sistema, como correções de bugs ou melhorias, não introduzam novos problemas.
 
-### Para o frontend:
-- Os testes devem cobrir todos os módulos que contenham lógica, como componentes, hooks e estados gerenciados.
-- Devem validar interações com o backend e o comportamento em diferentes cenários de UI/UX.
-- Os testes devem ser armazenados na pasta `tests` dentro de uma subpasta específica para o módulo relacionado.
+Os testes podem ser realizados de forma automatizada, utilizando ferramentas específicas, ou manualmente, dependendo da complexidade e do contexto do projeto. Eles são aplicados em diversas etapas do ciclo de desenvolvimento, incluindo testes unitários (validam partes isoladas do código), testes de integração (verificam interações entre módulos), testes de sistema (analisam o sistema completo) e testes de aceitação (validação final com o cliente).
 
 ---
 
-## 7.2 - Quem cria, executa e gerencia os testes?
+## 7.2 Como e Quais Testes Serão Implementados no Projeto Tupan
 
-Os testes são criados assim que a tarefa atinge os critérios de aceitação (DoD - Definition of Done). A cobertura de testes serve para:
-1. Garantir que as funcionalidades desenvolvidas atendam ao esperado.
-2. Assegurar que funcionalidades anteriores não sejam afetadas negativamente.
-
-### Papel dos integrantes:
-- **Criação dos testes**: A equipe de desenvolvimento e a equipe de QA (Quality Assurance) elaboram os testes unitários, de integração e validadores.
-- **Execução dos testes**: Assim que qualquer branch receber um *push*, os testes devem ser automaticamente executados pelo pipeline CI/CD.
-
-### Decisões baseadas nos resultados:
-- **Sucesso nos testes**: Permite o merge do código na branch principal.
-- **Falhas nos testes**: A equipe de desenvolvimento é responsável por corrigir os erros identificados antes do próximo merge.
+O projeto Tupan adotará tanto testes unitários quanto testes de integração. Este documento define padrões para a criação e execução dos testes, incluindo quem será responsável, quando os testes devem ser criados, os recursos necessários, os fluxos e as diretrizes para lidar com falhas, e as responsabilidades pela resolução de problemas.
 
 ---
 
-# Documentação de Testes de Integração
+# Diretrizes para Implementação de Testes - Projeto Tupan
 
-## 7.3 - Testes de Integração
+## 1. Introdução
 
-Os testes de integração são projetados para verificar o comportamento entre diferentes partes do sistema, garantindo que front-end e back-end funcionem corretamente de forma integrada ou individualmente. A seguir, detalham-se os tópicos principais:
-
-### 7.3.1 - Responsabilidades
-- **Criação e execução**: O testador (profissional responsável por testes) deve criar e executar os testes de integração, assegurando que cobrem todas as interações relevantes do sistema.  
-- **Correção de falhas**:  
-  - Deve ser designado um responsável específico para corrigir falhas nos testes de integração, sendo um para o front-end e outro para o back-end.  
-  - O prazo para correção varia conforme a complexidade da funcionalidade envolvida, devendo ser negociado entre o time de desenvolvimento e QA.  
+Este documento estabelece os padrões e diretrizes para o processo de testes no projeto Tupan, abrangendo testes unitários e de integração.
 
 ---
 
-### 7.3.2 - Execução e Armazenamento
-- **Execução automática**:  
-  - Os testes de integração devem ser executados automaticamente em eventos como *push* ou *merge request*.  
-  - A ferramenta utilizada para executar os gatilhos de testes é o **GitHub Actions**.  
+## 2. Padrões para Criação de Testes
 
-- **Armazenamento estruturado**:  
-  - **Backend**: Os testes devem ser armazenados na pasta `tests` do respectivo app, mantendo uma estrutura consistente.  
-  - **Frontend**: Os testes devem ser organizados dentro da pasta `tests`, em subpastas específicas para cada módulo.  
+### 2.1. Responsabilidade pela Criação
+- **Desenvolvedores**: Responsáveis pelos testes unitários das funcionalidades que implementarem.
+- **Testadores**: Responsáveis pelos testes de integração, garantindo a validação das interações entre módulos.
 
----
+### 2.2. Momento de Criação
+- Os testes devem ser criados logo após a definição dos critérios de aceitação das User Stories, preferencialmente antes da conclusão da funcionalidade (prática de TDD, quando aplicável).
 
-### 7.3.3 - Cobertura Esperada
-Embora opcional, pode ser útil manter este tópico para assegurar consistência e rastreabilidade nos testes de integração. Caso necessário, sugere-se incluir:  
-- **Interações críticas**: Validar interações entre APIs, banco de dados e fluxos de usuário essenciais.  
-- **Conformidade com restrições**: Garantir que permissões, regras de negócio e restrições sejam respeitadas em todas as interações.  
-
-*Dica*: Mantenha este tópico caso deseje registrar diretrizes mínimas de cobertura ou se o time enfrentar dificuldades frequentes relacionadas à abrangência dos testes.  
+### 2.3. Recursos Necessários
+- Documentação detalhada dos requisitos.
+- Critérios de aceitação bem definidos.
+- Ferramentas e ambientes de teste configurados adequadamente.
 
 ---
 
-### 7.3.4 - Erros e Resolução
-**Fluxo sugerido para resolução de erros em testes de integração**:
-1. **Detecção de falhas**:  
-   - Durante a execução automática, falhas nos testes devem ser reportadas automaticamente, utilizando ferramentas como GitHub Actions, com logs detalhados dos erros.  
+## 3. Padrões para Execução de Testes
 
-2. **Relato do problema**:  
-   - Criar uma *issue* no repositório correspondente, descrevendo o problema encontrado, incluindo logs e passos para reprodução.  
-   - Categorizar o problema (Ex.: falha em endpoint, erro na interação com API, validação de UI).  
+### 3.1. Responsabilidade pela Execução
+- **Testes Unitários**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions).
+- **Testes de Integração**: Executados em ambientes isolados por ferramentas de automação ou, se necessário, de forma manual pelos testadores.
 
-3. **Priorizar correção**:  
-   - O responsável pelo front-end ou back-end analisa a *issue* e define a prioridade com base na criticidade e impacto da falha.  
+A pipeline que executa os testes está configurada no arquivo `.github/workflows/tests.yaml` em todos os repositórios do projeto Tupan.
 
-4. **Correção e reexecução**:  
-   - Após corrigir o problema, os testes são reexecutados automaticamente para validar a solução.  
-   - Garantir que novos testes sejam adicionados, se necessário, para cobrir o cenário que ocasionou a falha.
+### 3.2. Comportamento em Caso de Erros
+- **Erros detectados**:
+  - O pipeline de build será interrompido para evitar o avanço de código com falhas.
+  - Logs detalhados serão gerados para facilitar a análise.
+  - Testadores notificarão as equipes responsáveis pelos erros identificados nos testes de integração.
 
 ---
 
-# Definition of Done (DoD) para Criação de Testes de Integração
+## 4. Fluxos e Diretrizes do Processo de Testes
 
-## Pré-requisitos para a criação dos testes
+### 4.1. Gerenciamento de Falhas
 
-1. **Documentação Completa**:
-   - Os critérios de aceitação devem estar documentados e detalhados na task.  
-   - Os endpoints, contratos de API (*request/response*) e fluxos do sistema devem estar definidos.  
-   - O esquema do banco de dados, se relevante, deve ser compartilhado.  
+- **Responsabilidades**:
+  - **Testes Unitários**: O desenvolvedor responsável pela funcionalidade corrigirá os problemas.
+  - **Testes de Integração**: Testadores notificarão o responsável pelo frontend ou backend, dependendo da origem do erro.
 
-2. **Disponibilidade do Ambiente**:
-   - Um ambiente de *staging* funcional deve estar configurado, contendo o front-end e o back-end integrados.  
-   - A base de dados do ambiente deve estar preenchida com dados de teste consistentes e relevantes.  
-   - A infraestrutura para execução de testes (ex.: CI/CD, GitHub Actions) deve estar operacional.  
+#### 4.1.1 Correção de Erros nos Testes de Integração
 
-3. **Funcionalidades Desenvolvidas**:
-   - As funcionalidades envolvidas na tarefa devem estar implementadas e ter passado pelos testes unitários.  
-   - Todas as dependências externas (APIs de terceiros, serviços internos) devem estar simuladas ou disponíveis.  
+A responsabilidade pela correção de erros identificados nos testes de integração será atribuída a um único responsável em cada área (frontend e backend), que será notificado pelos testadores sempre que um erro for detectado.
 
-4. **Alinhamento com o Testador**:
-   - O testador deve participar do refinamento da tarefa ou de reuniões relacionadas, garantindo que compreenda os fluxos e restrições necessários.  
+### 4.2. Acompanhamento e Correções
+- Falhas devem ser documentadas como issues no GitHub para rastreamento e priorização.
+- **Detalhes da Issue**:
+  - Critérios de aceitação da tarefa em que o teste falhou.
+  - Logs de execução do teste para facilitar a análise.
 
----
-
-## Quando o testador pode iniciar os testes de integração
-
-1. **Disponibilidade de Mocks ou Simuladores**:
-   - Caso as funcionalidades não estejam prontas, o testador pode começar a desenvolver os testes com base em mocks (ex.: Postman, JSON Server) ou simuladores fornecidos pelos desenvolvedores.  
-
-2. **Fluxo Documentado**:
-   - O desenvolvedor deve fornecer diagramas ou uma explicação detalhada do fluxo esperado, incluindo interações entre front-end e back-end.  
-
-3. **Entrega de Contratos**:
-   - Para APIs, os contratos devem estar definidos em ferramentas como Swagger, Postman ou GraphQL Playground.  
-
-4. **Checklist do Testador**:
-   - O testador deve verificar que possui os seguintes insumos:
-     - Acesso ao repositório de código e permissões para criar testes.  
-     - Ferramentas de teste configuradas (ex.: Cypress, Jest, etc.).  
-     - Scripts para inicialização de ambientes locais, se necessário.  
+Após as correções, os testes devem ser reexecutados para garantir que o problema foi resolvido sem introduzir novos erros.
 
 ---
 
-Este DoD garante que o testador tenha os recursos necessários para começar a criação dos testes de integração, mesmo que as funcionalidades ainda estejam em fase de desenvolvimento. Isso reduz gargalos e aumenta a produtividade do time.
+## 5. Ambiente de Teste - Projeto Tupan
 
+### 5.1. Configuração Geral do Ambiente
+Os testes serão organizados com uma estrutura clara e ferramentas específicas para o backend e frontend.
 
+---
+
+### 5.2. Backend
+
+#### 5.2.1. Biblioteca Utilizada
+- **Pytest**: Framework para criação e execução dos testes.
+
+#### 5.2.2. Estrutura de Diretórios
+Os testes de cada módulo serão armazenados em uma pasta dedicada, dentro do respectivo diretório do módulo.
+
+##### Exemplo de Estrutura:
+```
+/src
+    /tupan
+        /usuarios
+            __init__.py
+            admin.py
+            views.py
+            urls.py
+            serializers.py
+            /tests
+                test_views.py
+                test_urls.py
+```
+
+---
+
+### 5.3. Frontend
+
+#### 5.3.1. Biblioteca Utilizada
+- **Jest**: Framework para criação e execução dos testes.
+
+#### 5.3.2. Estrutura de Diretórios
+Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpastas para escopos específicos.
+
+##### Exemplo de Estrutura:
+
+```
+/src
+    /app
+    /components
+        /alertas
+            confirmacao.tsx
+        /estacao
+            estacao.tsx
+    /hooks
+    /tests
+        /estacao
+            adicionarEstacao.test.ts
+            integracaoEstacoes.test.ts
+```
+
+> **Nota**: Testes fora das subpastas abrangem múltiplos escopos.
