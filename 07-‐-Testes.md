@@ -51,6 +51,7 @@ Este documento estabelece os padrões e diretrizes para o processo de testes no 
 - **Testes de Integração**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions) após um pull request para a branch `main` ou, se necessário, de forma manual pelos testadores.
 
 A pipeline que executa os testes unitários está configurada no arquivo `.github/workflows/unit_test.yaml` em todos os repositórios do projeto Tupan.
+
 A pipeline que executa os testes de integração está configurada no arquivo `.github/workflows/inter_test.yaml` em todos os repositórios do projeto Tupan.
 
 ### 7.5.2. Comportamento em Caso de Erros
