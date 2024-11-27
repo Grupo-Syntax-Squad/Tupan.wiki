@@ -48,9 +48,10 @@ Este documento estabelece os padrões e diretrizes para o processo de testes no 
 
 ### 7.5.1. Responsabilidade pela Execução
 - **Testes Unitários**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions).
-- **Testes de Integração**: Executados em ambientes isolados por ferramentas de automação ou, se necessário, de forma manual pelos testadores.
+- **Testes de Integração**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions) ou, se necessário, de forma manual pelos testadores.
 
-A pipeline que executa os testes está configurada no arquivo `.github/workflows/tests.yaml` em todos os repositórios do projeto Tupan.
+A pipeline que executa os testes unitários está configurada no arquivo `.github/workflows/unit_test.yaml` em todos os repositórios do projeto Tupan.
+A pipeline que executa os testes de integração está configurada no arquivo `.github/workflows/inter_test.yaml` em todos os repositórios do projeto Tupan.
 
 ### 7.5.2. Comportamento em Caso de Erros
 - **Erros detectados**:
@@ -95,7 +96,7 @@ Os testes serão organizados com uma estrutura clara e ferramentas específicas 
 - **Pytest**: Framework para criação e execução dos testes.
 
 #### 7.7.2.2. Estrutura de Diretórios
-Os testes de cada módulo serão armazenados em uma pasta dedicada, dentro do respectivo diretório do módulo.
+Os testes de cada app serão armazenados em uma pasta dedicada, dentro do respectivo diretório do app.
 
 ##### Exemplo de Estrutura:
 ```
