@@ -55,7 +55,6 @@ A pipeline que executa os testes de integração está configurada no arquivo `.
 
 ### 7.5.2. Comportamento em Caso de Erros
 - **Erros detectados**:
-  - O pipeline de build será interrompido para evitar o avanço de código com falhas.
   - Logs detalhados serão gerados para facilitar a análise.
   - Testadores notificarão as equipes responsáveis pelos erros identificados nos testes de integração.
 
