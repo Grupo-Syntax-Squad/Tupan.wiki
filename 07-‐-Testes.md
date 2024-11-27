@@ -48,11 +48,9 @@ Este documento estabelece os padrões e diretrizes para o processo de testes no 
 
 ### 7.5.1. Responsabilidade pela Execução
 - **Testes Unitários**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions) após um pull request para a branch `develop`.
-- **Testes de Integração**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions) após um pull request para a branch `main` ou, se necessário, de forma manual pelos testadores.
+- **Testes de Integração**: Executados de forma manual pelos testadores.
 
 A pipeline que executa os testes unitários está configurada no arquivo `.github/workflows/unit_test.yaml` em todos os repositórios do projeto Tupan.
-
-A pipeline que executa os testes de integração está configurada no arquivo `.github/workflows/inter_test.yaml` em todos os repositórios do projeto Tupan.
 
 ### 7.5.2. Comportamento em Caso de Erros
 - **Erros detectados**:
@@ -67,7 +65,7 @@ A pipeline que executa os testes de integração está configurada no arquivo `.
 
 - **Responsabilidades**:
   - **Testes Unitários**: O desenvolvedor responsável pela funcionalidade corrigirá os problemas.
-  - **Testes de Integração**: Testadores fará a análise dos erros ocorridos e notificará o devido responsável pelo frontend ou backend, dependendo da origem do erro.
+  - **Testes de Integração**: Testadores farão a análise dos erros ocorridos e notificarão o devido responsável pelo frontend ou backend, dependendo da origem do erro.
 
 ### 7.6.2. Correção de Erros nos Testes de Integração
 
