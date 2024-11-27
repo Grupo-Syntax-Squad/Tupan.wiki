@@ -22,37 +22,37 @@ O projeto Tupan adotará tanto testes unitários quanto testes de integração. 
 
 # Diretrizes para Implementação de Testes - Projeto Tupan
 
-## 1. Introdução
+## 7.3. Introdução
 
 Este documento estabelece os padrões e diretrizes para o processo de testes no projeto Tupan, abrangendo testes unitários e de integração.
 
 ---
 
-## 2. Padrões para Criação de Testes
+## 7.4. Padrões para Criação de Testes
 
-### 2.1. Responsabilidade pela Criação
+### 7.4.1. Responsabilidade pela Criação
 - **Desenvolvedores**: Responsáveis pelos testes unitários das funcionalidades que implementarem.
 - **Testadores**: Responsáveis pelos testes de integração, garantindo a validação das interações entre módulos.
 
-### 2.2. Momento de Criação
+### 7.4.2. Momento de Criação
 - Os testes devem ser criados logo após a definição dos critérios de aceitação das User Stories, preferencialmente antes da conclusão da funcionalidade (prática de TDD, quando aplicável).
 
-### 2.3. Recursos Necessários
+### 7.4.3. Recursos Necessários
 - Documentação detalhada dos requisitos.
 - Critérios de aceitação bem definidos.
 - Ferramentas e ambientes de teste configurados adequadamente.
 
 ---
 
-## 3. Padrões para Execução de Testes
+## 7.5. Padrões para Execução de Testes
 
-### 3.1. Responsabilidade pela Execução
+### 7.5.1. Responsabilidade pela Execução
 - **Testes Unitários**: Executados automaticamente por meio de pipelines de integração contínua (GitHub Actions).
 - **Testes de Integração**: Executados em ambientes isolados por ferramentas de automação ou, se necessário, de forma manual pelos testadores.
 
 A pipeline que executa os testes está configurada no arquivo `.github/workflows/tests.yaml` em todos os repositórios do projeto Tupan.
 
-### 3.2. Comportamento em Caso de Erros
+### 7.5.2. Comportamento em Caso de Erros
 - **Erros detectados**:
   - O pipeline de build será interrompido para evitar o avanço de código com falhas.
   - Logs detalhados serão gerados para facilitar a análise.
@@ -60,19 +60,19 @@ A pipeline que executa os testes está configurada no arquivo `.github/workflows
 
 ---
 
-## 4. Fluxos e Diretrizes do Processo de Testes
+## 7.6. Fluxos e Diretrizes do Processo de Testes
 
-### 4.1. Gerenciamento de Falhas
+### 7.6.1. Gerenciamento de Falhas
 
 - **Responsabilidades**:
   - **Testes Unitários**: O desenvolvedor responsável pela funcionalidade corrigirá os problemas.
   - **Testes de Integração**: Testadores notificarão o responsável pelo frontend ou backend, dependendo da origem do erro.
 
-#### 4.1.1 Correção de Erros nos Testes de Integração
+### 7.6.2. Correção de Erros nos Testes de Integração
 
 A responsabilidade pela correção de erros identificados nos testes de integração será atribuída a um único responsável em cada área (frontend e backend), que será notificado pelos testadores sempre que um erro for detectado.
 
-### 4.2. Acompanhamento e Correções
+### 7.6.3. Acompanhamento e Correções
 - Falhas devem ser documentadas como issues no GitHub para rastreamento e priorização.
 - **Detalhes da Issue**:
   - Critérios de aceitação da tarefa em que o teste falhou.
@@ -82,19 +82,19 @@ Após as correções, os testes devem ser reexecutados para garantir que o probl
 
 ---
 
-## 5. Ambiente de Teste - Projeto Tupan
+## 7.7. Ambiente de Teste - Projeto Tupan
 
-### 5.1. Configuração Geral do Ambiente
+### 7.7.1. Configuração Geral do Ambiente
 Os testes serão organizados com uma estrutura clara e ferramentas específicas para o backend e frontend.
 
 ---
 
-### 5.2. Backend
+### 7.7.2. Backend
 
-#### 5.2.1. Biblioteca Utilizada
+#### 7.7.2.1. Biblioteca Utilizada
 - **Pytest**: Framework para criação e execução dos testes.
 
-#### 5.2.2. Estrutura de Diretórios
+#### 7.7.2.2. Estrutura de Diretórios
 Os testes de cada módulo serão armazenados em uma pasta dedicada, dentro do respectivo diretório do módulo.
 
 ##### Exemplo de Estrutura:
@@ -114,12 +114,12 @@ Os testes de cada módulo serão armazenados em uma pasta dedicada, dentro do re
 
 ---
 
-### 5.3. Frontend
+### 7.7.3. Frontend
 
-#### 5.3.1. Biblioteca Utilizada
+#### 7.7.3.1. Biblioteca Utilizada
 - **Jest**: Framework para criação e execução dos testes.
 
-#### 5.3.2. Estrutura de Diretórios
+#### 7.7.3.2. Estrutura de Diretórios
 Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpastas para escopos específicos.
 
 ##### Exemplo de Estrutura:
