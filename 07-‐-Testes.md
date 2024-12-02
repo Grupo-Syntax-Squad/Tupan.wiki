@@ -106,6 +106,9 @@ Os testes de cada app serão armazenados em uma pasta dedicada, dentro do respec
             /tests
                 test_views.py
                 test_urls.py
+    /integracao_tests
+        /usuarios
+            test_views.py
 ```
 
 ### 7.7.2. Frontend
@@ -130,6 +133,7 @@ Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpasta
     /tests
         /estacao
             adicionarEstacao.test.ts
+        /integracao
             integracaoEstacoes.test.ts
 ```
 
