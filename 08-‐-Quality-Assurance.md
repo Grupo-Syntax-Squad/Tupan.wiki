@@ -7,7 +7,7 @@ As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a
 ## 8.3 - Código limpo (clean code);
 A garantia da qualidade contribui para o desenvolvimento de um código mais limpo, ou seja, um código consistente e fácil de entender tanto para aquele que o desenvolveu, quanto outros desenvolvedores. Assim é possível reduzir o risco de bugs e facilita o processo de testes e depuração, além das manutenções que seram realizadas no software.
 
-## Percentual de tarefas concluídas
+## Percentual de tarefas concluídas por Sprint
 
 $$
 \
@@ -15,8 +15,33 @@ $$
 \
 $$
 
-Sprint 1 - 
-Sprint 1 - 
+<details>
+<summary> Sprint 1: 100% </summary>
+   
+  Concluídas: 19
+
+  Total de tarefas: 19
+
+</details>
+
+<details>
+<summary> Sprint 1: 100% </summary>
+   
+  Concluídas: 19
+
+  Total de tarefas: 19
+
+</details>
+
+<details>
+<summary> Sprint 1: 100% </summary>
+   
+  Concluídas: 19
+
+  Total de tarefas: 19
+
+</details>
+
 
 
 ## Duplicação (SonarQube)
