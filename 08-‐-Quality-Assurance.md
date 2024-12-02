@@ -1,10 +1,10 @@
 ## 8.1 - O que é QA?
 **QA**, ou **Quality Assurance (Garantia da Qualidade)**, é uma área focada em garantir que produtos, especialmente de software como o Tupan, atendam aos padrões de qualidade definidos antes de serem lançados ou utilizados. No contexto de desenvolvimento de software, QA envolve a criação de processos, metodologias e testes para verificar se o produto está funcionando como esperado, sem bugs e com desempenho adequado.
 
-## 8.3 - Código limpo (clean code);
+## 8.2- Código limpo (clean code);
 A garantia da qualidade contribui para o desenvolvimento de um código mais limpo, ou seja, um código consistente e fácil de entender tanto para aquele que o desenvolveu, quanto outros desenvolvedores. Assim é possível reduzir o risco de bugs e facilita o processo de testes e depuração, além das manutenções que seram realizadas no software.
 
-## 8.4 - Tecnologias Utilizadas;
+## 8.3 - Tecnologias Utilizadas;
 `SonarQube`: Ferramenta de análise estática de código que ajuda a garantir a qualidade do código ao identificar problemas como bugs, vulnerabilidades de segurança, "code smells" (mau cheiro de código) e duplicações.
 
 `Grafana`: Ferramenta de visualização e monitoramento de dados open-source. Ele é usado para criar dashboards interativos e personalizáveis, que permitem monitorar métricas, logs e outros dados de sistemas em tempo real. 
@@ -13,7 +13,7 @@ A garantia da qualidade contribui para o desenvolvimento de um código mais limp
 
 `Pytest`: Framework de testes para Python utilizado no Back-End, que facilitou a criação, organização e execução de testes automatizados.
 
-## 8.2 - Métricas de Qualidade
+## 8.4 - Métricas de Qualidade
 As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a medir, monitorar e avaliar a eficácia dos processos de desenvolvimento e garantir que o produto final atenda aos requisitos estabelecidos. Elas fornecem dados quantificáveis para analisar a qualidade do software e identificar áreas que necessitam de melhorias. A seguir estão as métricas utilizadas no desenvolvimento do Tupan com suas respectivas tecnologias. 
 
 ## Percentual de tarefas concluídas por Sprint e Total
@@ -119,7 +119,10 @@ $$
 
 ### Cobertura Total: 48.67%
 
-## 8.4 - Testes automáticos;
+## Quality Gate
+O Quality Gate do SonarQube é uma funcionalidade que permite definir critérios de qualidade para o código analisado. Ele é essencial para garantir que o código de um projeto atenda a padrões de qualidade específicos antes de ser promovido para produção, por exemplo. O Quality Gate funciona como uma barreira que verifica se o código está dentro de parâmetros aceitáveis, e se não estiver, impede que o projeto avance.
+
+## 8.5 - Testes automáticos;
 Rodando testes com Jest
 
 No terminal, após clonar o Front-End do projeto, entre na pasta tupan e execute o seguinte código:
