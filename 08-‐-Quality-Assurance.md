@@ -131,28 +131,3 @@ O Quality Gate do SonarQube é uma funcionalidade que permite definir critérios
 Exemplo:
 <img width="692" alt="{803A63DA-D3D5-4B60-885B-B70FBD4FEF0D}" src="https://github.com/user-attachments/assets/ad92f4c2-082d-42bb-a9c4-8e320f75c685">
 
-
-## 8.5 - Testes automáticos;
-Rodando testes com Jest
-
-No terminal, após clonar o Front-End do projeto, entre na pasta tupan e execute o seguinte código:
-```
-npm test
-```
-Resultado:
-
-![image](https://github.com/user-attachments/assets/2fab5e9c-c89c-486b-8e72-7e99d93c6031)
-
-Rodando testes com Pytest
-
-Para rodar os testes do Pytest, clone o Back-end do projeto, entre na pasta 'src/tupan'. Em seguida, execute o comando 'pytest' ou 'pytest --cov=tupan' para visualizar de forma mais detalhada a execução dos testes.
-```
-pytest
-```
-ou
-```
-pytest --cov=tupan
-```
-Resultado:
-
-![image](https://github.com/user-attachments/assets/08749b64-3d51-4785-a1fe-9016a8785645)
