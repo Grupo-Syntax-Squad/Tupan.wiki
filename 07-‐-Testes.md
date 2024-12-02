@@ -151,3 +151,29 @@ Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpasta
 |                       | CT003.002-Cadastro de Alertas com todos os dados válidos | **Dado** que eu esteja na tela de cadastro de alertas <br> **Quando** preencher o nome e a condição <br> **Então** o sistema deve exibir a mensagem "Alerta cadastrado com sucesso!" |     :heavy_check_mark:   |
 | 004-Cadastro de Parâmetros | CT004.001-Cadastro de Parâmetros sem dados obrigatórios | **Dado** que eu esteja na tela de cadastro de parâmetros <br> **Quando** não preencher o nome do parâmetro, o nome do json e a categoria (campos obrigatórios) <br> **Então** o sistema deve exibir mensagem de erro "Preencha os campos obrigatórios." |   :heavy_check_mark:     |
 |                       | CT004.002-Cadastro de Parâmetros com todos os dados válidos | **Dado** que eu esteja na tela de cadastro de parâmetros <br> **Quando** preencher o nome do parâmetro, o nome do json e a categoria <br> **Então** o sistema deve exibir a mensagem "Parâmetro cadastrado com sucesso!" |  :heavy_check_mark:      |
+
+## 7.9 Exemplo de card
+
+### Criação da tela de Dashboards
+
+### **_O que fazer_**:
+Criar a tela de exibição dos dashboards com as informações das estações.
+### **_Restrições_**: 
+Não exibir dashboards que não apresentem informações
+### **_Falha_**: 
+Se um dashboard não possui nenhum valor a exibir o mesmo deve ser ocultado da página
+### **_Conteúdo_**: 
+Dados das estações metereológicas.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Aceitação_**:
+- [ ] Os dashboards devem apresentar informações de fácil leitura;
+- [ ] Legendas/títulos explicativos de cada dashboard exibido;
+- [x] Passou nos testes unitários
+- [x] Passou nos testes de integração
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Apoio_**:
+Não há material de apoio.
