@@ -7,6 +7,13 @@ As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a
 ## 8.3 - Código limpo (clean code);
 A garantia da qualidade contribui para o desenvolvimento de um código mais limpo, ou seja, um código consistente e fácil de entender tanto para aquele que o desenvolveu, quanto outros desenvolvedores. Assim é possível reduzir o risco de bugs e facilita o processo de testes e depuração, além das manutenções que seram realizadas no software.
 
+## 8.4 - Tecnologias Utilizadas;
+`Jest`: Utilizado no Front-End, para testes unitários e de integração, permitindo simular comportamentos e validar saídas do código.
+
+`Pytest`: Framework de testes para Python utilizado no Back-End, que facilitou a criação, organização e execução de testes automatizados.
+
+`SonarQube`: Ferramenta de análise estática de código que ajuda a garantir a qualidade do código ao identificar problemas como bugs, vulnerabilidades de segurança, "code smells" (mau cheiro de código) e duplicações.
+
 ## Percentual de tarefas concluídas por Sprint e Total
 
 O Percentual de Tarefas Concluídas é uma métrica importante para avaliar o progresso do projeto. Ele é calculado com base no número de tarefas concluídas em relação ao total de tarefas planejadas. A fórmula para calcular o percentual é:
@@ -51,19 +58,22 @@ $$
 #### Total: 90,5%
 
 
-## Duplicação (SonarQube)
+## Duplicação (SonarQube Cloud)
 
-O SonarQube mede o percentual de código duplicado no projeto, ou seja, trechos de código idênticos ou quase idênticos. É feito de forma automalizada e é essencial para reduzir redundâncias
+O SonarQube mede o percentual de código duplicado no projeto, ou seja, trechos de código idênticos ou quase idênticos. É feito de forma automalizada e é essencial para reduzir redundâncias.
 
-Taxa de duplicação: 5.4%
+<details>
+<summary> Taxa de duplicação: 5.4% </summary>
+Duplicações no Front-end: 5.4%
+
+Duplicações no Back-end: 0
+</details>
 
 ## Cobertura de Testes (Realizadas com Jest e Pytest)
 
 A cobertura de teste foi feita de forma automatizada pelo Jest e pelo Pytest, garantindo que tanto o código de Front-End quanto de Back-End fossem testados de maneira eficiente e contínua. Juntas, essas ferramentas ajudam a assegurar a qualidade, confiabilidade e manutenção do software, além de fornecerem métricas precisas de cobertura de código.
 
-`Jest`: Utilizado no Front-End, para testes unitários e de integração, permitindo simular comportamentos e validar saídas do código.
 
-`Pytest`: Framework de testes para Python utilizado no Back-End, que facilitou a criação, organização e execução de testes automatizados.
 
 $$
 \text{Cobertura total} = 
@@ -100,7 +110,6 @@ npm test
 Resultado:
 
 ![image](https://github.com/user-attachments/assets/2fab5e9c-c89c-486b-8e72-7e99d93c6031)
-
 
 Rodando testes com Pytest
 
