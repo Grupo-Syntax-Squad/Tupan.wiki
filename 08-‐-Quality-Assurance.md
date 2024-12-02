@@ -7,7 +7,10 @@ As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a
 ## 8.3 - Código limpo (clean code);
 A garantia da qualidade contribui para o desenvolvimento de um código mais limpo, ou seja, um código consistente e fácil de entender tanto para aquele que o desenvolveu, quanto outros desenvolvedores. Assim é possível reduzir o risco de bugs e facilita o processo de testes e depuração, além das manutenções que seram realizadas no software.
 
-## Percentual de tarefas concluídas por Sprint
+## Percentual de tarefas concluídas por Sprint e Total
+
+O Percentual de Tarefas Concluídas é uma métrica importante para avaliar o progresso do projeto. Ele é calculado com base no número de tarefas concluídas em relação ao total de tarefas planejadas. A fórmula para calcular o percentual é:
+
 
 $$
 \
@@ -15,33 +18,37 @@ $$
 \
 $$
 
-<details>
-<summary> Sprint 1: 100% </summary>
+
+ #### Sprint 1 - 100% 
    
-  Concluídas: 19
+    Tarefas Concluídas: 19
 
-  Total de tarefas: 19
+    Total de tarefas: 19
 
-</details>
 
-<details>
-<summary> Sprint 1: 100% </summary>
+ #### Sprint 2 - 100% 
    
-  Concluídas: 19
+    Tarefas Concluídas: 10
 
-  Total de tarefas: 19
+    Total de tarefas: 10
 
-</details>
 
-<details>
-<summary> Sprint 1: 100% </summary>
+
+#### Sprint 3 - 90% 
    
-  Concluídas: 19
+    Tarefas Concluídas: 9
 
-  Total de tarefas: 19
+    Total de tarefas: 10
 
-</details>
 
+#### Sprint 4 - 100%
+   
+    Tarefas Concluídas: 3
+
+    Total de tarefas: 3
+
+
+#### Total: 90,5%
 
 
 ## Duplicação (SonarQube)
@@ -68,23 +75,18 @@ $$
 \right)
 $$
 
-<details>
-<summary> Front-End </summary>
 
-Cobertura: 45.31%
+* Front-End 
 
-Total de linhas: 27.127
+  Cobertura: 45.31%
 
-</details>
+  Total de linhas: 27.127
 
-<details>
-<summary> Back-End </summary>
+* Back-End
 
-Cobertura: 74%
+  Cobertura: 74%
 
-Total de linhas: 3.537
-
-</details>
+  Total de linhas: 3.537
 
 ### Cobertura Total: 48.67%
 
