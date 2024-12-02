@@ -1,18 +1,20 @@
 ## 8.1 - O que é QA?
 **QA**, ou **Quality Assurance (Garantia da Qualidade)**, é uma área focada em garantir que produtos, especialmente de software como o Tupan, atendam aos padrões de qualidade definidos antes de serem lançados ou utilizados. No contexto de desenvolvimento de software, QA envolve a criação de processos, metodologias e testes para verificar se o produto está funcionando como esperado, sem bugs e com desempenho adequado.
 
-## 8.2 - Métricas de Qualidade
-As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a medir, monitorar e avaliar a eficácia dos processos de desenvolvimento e garantir que o produto final atenda aos requisitos estabelecidos. Elas fornecem dados quantificáveis para analisar a qualidade do software e identificar áreas que necessitam de melhorias. A seguir estão as métricas utilizadas no desenvolvimento do Tupan com suas respectivas tecnologias. 
-
 ## 8.3 - Código limpo (clean code);
 A garantia da qualidade contribui para o desenvolvimento de um código mais limpo, ou seja, um código consistente e fácil de entender tanto para aquele que o desenvolveu, quanto outros desenvolvedores. Assim é possível reduzir o risco de bugs e facilita o processo de testes e depuração, além das manutenções que seram realizadas no software.
 
 ## 8.4 - Tecnologias Utilizadas;
+`SonarQube`: Ferramenta de análise estática de código que ajuda a garantir a qualidade do código ao identificar problemas como bugs, vulnerabilidades de segurança, "code smells" (mau cheiro de código) e duplicações.
+
+`Grafana`: Ferramenta de visualização e monitoramento de dados open-source. Ele é usado para criar dashboards interativos e personalizáveis, que permitem monitorar métricas, logs e outros dados de sistemas em tempo real. 
+
 `Jest`: Utilizado no Front-End, para testes unitários e de integração, permitindo simular comportamentos e validar saídas do código.
 
 `Pytest`: Framework de testes para Python utilizado no Back-End, que facilitou a criação, organização e execução de testes automatizados.
 
-`SonarQube`: Ferramenta de análise estática de código que ajuda a garantir a qualidade do código ao identificar problemas como bugs, vulnerabilidades de segurança, "code smells" (mau cheiro de código) e duplicações.
+## 8.2 - Métricas de Qualidade
+As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a medir, monitorar e avaliar a eficácia dos processos de desenvolvimento e garantir que o produto final atenda aos requisitos estabelecidos. Elas fornecem dados quantificáveis para analisar a qualidade do software e identificar áreas que necessitam de melhorias. A seguir estão as métricas utilizadas no desenvolvimento do Tupan com suas respectivas tecnologias. 
 
 ## Percentual de tarefas concluídas por Sprint e Total
 
@@ -26,14 +28,14 @@ $$
 $$
 
 
- #### Sprint 1 - 100% 
+ #### :white_check_mark: Sprint 1 - 100% 
    
     Tarefas Concluídas: 19
 
     Total de tarefas: 19
 
 
- #### Sprint 2 - 100% 
+ #### :white_check_mark: Sprint 2 - 100% 
    
     Tarefas Concluídas: 10
 
@@ -41,14 +43,14 @@ $$
 
 
 
-#### Sprint 3 - 90% 
+#### :white_check_mark: Sprint 3 - 90% 
    
     Tarefas Concluídas: 9
 
     Total de tarefas: 10
 
 
-#### Sprint 4 - 100%
+#### :white_check_mark: Sprint 4 - 100%
    
     Tarefas Concluídas: 3
 
@@ -68,6 +70,23 @@ Duplicações no Front-end: 5.4%
 
 Duplicações no Back-end: 0
 </details>
+
+
+## CVSS (Grafana)
+CVSS (Common Vulnerability Scoring System) é um padrão aberto para avaliar e comunicar a gravidade de vulnerabilidades de segurança em sistemas de TI. Ele fornece uma pontuação numérica que reflete a gravidade de uma vulnerabilidade, ajudando organizações a priorizarem ações corretivas com base no impacto potencial da falha.
+
+#### Pontuação
+A pontuação CVSS varia de 0.0 a 10.0, com classificações como:
+
+| Severidade    |    Score   |
+| -----------   | ---------- |
+| Nenhuma       |     0.0    |
+| Baixa         | 0.1 - 3.9  |
+| Média         | 4.0 - 6.9  |
+| Alta          | 7.0 - 8.9  |
+| Crítico       | 9.0 - 10.0 |
+
+#### Pontuação Tupan: 7.50
 
 ## Cobertura de Testes (Realizadas com Jest e Pytest)
 
