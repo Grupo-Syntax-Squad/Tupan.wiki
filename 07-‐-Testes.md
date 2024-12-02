@@ -35,7 +35,9 @@ Este documento estabelece os padrões e diretrizes para o processo de testes no 
 - **Testadores**: Responsáveis pelos testes de integração, garantindo a validação das interações entre módulos.
 
 ### 7.4.2. Momento de Criação
-- Os testes devem ser criados logo após a definição dos critérios de aceitação das User Stories, preferencialmente antes da conclusão da funcionalidade (prática de TDD, quando aplicável). Nos casos de testes unitários é importante testar a menor parte testável, o **método**. 
+- Os testes devem ser criados logo após a definição dos critérios de aceitação das User Stories, preferencialmente antes da conclusão da funcionalidade (prática de TDD, quando aplicável). Nos casos de testes unitários é importante testar a menor parte testável, o **método**.
+
+Para os testes de integração é necessário cada teste popular o banco com os dados necessários para o respectivo caso de teste que ele pretende validar, e ao final do teste o mesmo deve realizar a conexão com o banco para limpar os dados preenchidos para o respectivo caso de teste.
 
 ### 7.4.3. Recursos Necessários
 - Documentação detalhada dos requisitos.
