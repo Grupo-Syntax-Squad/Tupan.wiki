@@ -44,6 +44,17 @@ Utilizamos GitHub Actions para realizar a integração contínua (CI) e deploy c
 
 ### 1.3.5. Deploy
 
+Para o deploy utilizaremos a AWS com:
+
+- Docker para contêinerização
+- Instâncias EC2 para rodar os contêineres
+- ECS para criar o cluster de contêineres e e configurações de escalonamento
+- ECR para armazenar as imagens Docker
+- Load Balancer para distribuir o tráfego entre as instâncias
+- RDS para o banco Postgres
+- ElastiCache para o banco Redis
+- Github Actions para buildar as imagens e atualizar as instâncias com a nova imagem sempre que for feito push na main
+
 ### 1.3.6. Testes
 
 Adotamos uma estratégia robusta de testes para garantir a qualidade do software. Nossos testes incluem:
