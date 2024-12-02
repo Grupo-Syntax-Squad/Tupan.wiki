@@ -121,6 +121,9 @@ $$
 
 ## Quality Gate
 O Quality Gate do SonarQube é uma funcionalidade que permite definir critérios de qualidade para o código analisado. Ele é essencial para garantir que o código de um projeto atenda a padrões de qualidade específicos antes de ser promovido para produção, por exemplo. O Quality Gate funciona como uma barreira que verifica se o código está dentro de parâmetros aceitáveis, e se não estiver, impede que o projeto avance.
+Exemplo:
+<img width="692" alt="{803A63DA-D3D5-4B60-885B-B70FBD4FEF0D}" src="https://github.com/user-attachments/assets/ad92f4c2-082d-42bb-a9c4-8e320f75c685">
+
 
 ## 8.5 - Testes automáticos;
 Rodando testes com Jest
