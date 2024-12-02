@@ -18,7 +18,9 @@ As métricas de qualidade são fundamentais para o processo de QA, pois ajudam a
 
 ## Percentual de tarefas concluídas por Sprint e Total
 
-O Percentual de Tarefas Concluídas é uma métrica importante para avaliar o progresso do projeto. Ele é calculado com base no número de tarefas concluídas em relação ao total de tarefas planejadas. A fórmula para calcular o percentual é:
+O Percentual de Tarefas Concluídas é uma métrica importante para avaliar o progresso do projeto. Ele é calculado com base no número de tarefas concluídas em relação ao total de tarefas planejadas. 
+* Feito de forma manual.
+A fórmula para calcular o percentual é:
 
 
 $$
@@ -64,6 +66,8 @@ $$
 
 O SonarQube mede o percentual de código duplicado no projeto, ou seja, trechos de código idênticos ou quase idênticos. É feito de forma automalizada e é essencial para reduzir redundâncias.
 
+* Feito de forma automatizada
+
 <details>
 <summary> Taxa de duplicação: 5.4% </summary>
 Duplicações no Front-end: 5.4%
@@ -74,6 +78,7 @@ Duplicações no Back-end: 0
 
 ## CVSS (Grafana)
 CVSS (Common Vulnerability Scoring System) é um padrão aberto para avaliar e comunicar a gravidade de vulnerabilidades de segurança em sistemas de TI. Ele fornece uma pontuação numérica que reflete a gravidade de uma vulnerabilidade, ajudando organizações a priorizarem ações corretivas com base no impacto potencial da falha.
+* Feito de forma automatizada.
 
 #### Pontuação
 A pontuação CVSS varia de 0.0 a 10.0, com classificações como:
