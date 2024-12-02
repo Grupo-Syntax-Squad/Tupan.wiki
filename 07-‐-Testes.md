@@ -65,11 +65,11 @@ A pipeline que executa os testes unitários está configurada no arquivo `.githu
 
 - **Responsabilidades**:
   - **Testes Unitários**: O desenvolvedor responsável pela funcionalidade corrigirá os problemas.
-  - **Testes de Integração**: Testadores farão a análise dos erros ocorridos e notificarão o devido responsável pelo frontend ou backend, dependendo da origem do erro.
+  - **Testes de Integração**: Os testadores serão responsáveis por analisar os erros identificados e notificar o responsável apropriado, seja do frontend ou do backend, conforme a origem do problema.
 
 ### 7.6.2. Correção de Erros nos Testes de Integração
 
-A responsabilidade pela correção de erros identificados nos testes de integração será atribuída a um único responsável em cada área (frontend e backend), que será notificado pelos testadores sempre que um erro for detectado.
+A correção dos erros identificados nos testes de integração ficará a cargo de um responsável específico em cada área (frontend e backend), que será notificado pelos testadores sempre que um problema for encontrado.
 
 ### 7.6.3. Acompanhamento e Correções
 - Falhas devem ser documentadas como issues no GitHub para rastreamento e priorização.
@@ -83,20 +83,17 @@ Após as correções, os testes devem ser reexecutados para garantir que o probl
 
 ## 7.7. Ambiente de Teste - Projeto Tupan
 
-### 7.7.1. Configuração Geral do Ambiente
 Os testes serão organizados com uma estrutura clara e ferramentas específicas para o backend e frontend.
 
----
+### 7.7.1. Backend
 
-### 7.7.2. Backend
-
-#### 7.7.2.1. Biblioteca Utilizada
+#### Biblioteca Utilizada
 - **Pytest**: Framework para criação e execução dos testes.
 
-#### 7.7.2.2. Estrutura de Diretórios
+#### Estrutura de Diretórios
 Os testes de cada app serão armazenados em uma pasta dedicada, dentro do respectivo diretório do app.
 
-##### Exemplo de Estrutura:
+#### Exemplo de Estrutura:
 ```
 /src
     /tupan
@@ -111,17 +108,15 @@ Os testes de cada app serão armazenados em uma pasta dedicada, dentro do respec
                 test_urls.py
 ```
 
----
+### 7.7.2. Frontend
 
-### 7.7.3. Frontend
-
-#### 7.7.3.1. Biblioteca Utilizada
+#### Biblioteca Utilizada
 - **Jest**: Framework para criação e execução dos testes.
 
-#### 7.7.3.2. Estrutura de Diretórios
+#### Estrutura de Diretórios
 Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpastas para escopos específicos.
 
-##### Exemplo de Estrutura:
+#### Exemplo de Estrutura:
 
 ```
 /src
@@ -139,3 +134,20 @@ Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpasta
 ```
 
 > **Nota**: Testes fora das subpastas abrangem múltiplos escopos.
+
+---
+
+## 7.8 Casos de teste
+
+| Cenário               | Caso de Teste                                        | BDD                                                                                                                                                  | Status |
+|-----------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
+| 001-Login             | CT001.001-Login com e-mail inválido                 | **Dado** que eu esteja na tela de login <br> **Quando** preencher usuário com e-mail sem `@` <br> **Então** o sistema deve exibir mensagem de erro "Inclua um `@` no endereço de email". |   :heavy_check_mark:     |
+|                       | CT001.002-Login válido com e-mail e senha           | **Dado** que eu esteja na tela de login <br> **Quando** preencher usuário corretamente <br> **E** preencher campo senha corretamente <br> **Então** o sistema deve acessar a tela inicial. |    :heavy_check_mark:    |
+| 002-Cadastro de Estações | CT002.001-Cadastro de Estação sem dados obrigatórios | **Dado** que eu esteja na tela de cadastro de estações <br> **Quando** não preencher o nome, tópico e endereço (campos obrigatórios) <br> **Então** o sistema deve exibir mensagem de erro "Preencha todos os campos obrigatórios." |   :heavy_check_mark:     |
+|                       | CT002.002-Cadastro de Estação com todos os dados válidos | **Dado** que eu esteja na tela de cadastro de estações <br> **Quando** preencher o nome, tópico e endereço com dados válidos <br> **Então** o sistema deve exibir mensagem "Estação cadastrada com sucesso!" |   :heavy_check_mark:     |
+|                       | CT002.003 - Endereço da estação com CEP inválido     | **Dado** que eu esteja na tela de cadastro de estações <br> **Quando** preencher o endereço da estação com CEP inválido <br> **Então** o sistema deve exibir uma mensagem de que o CEP é inválido |   :heavy_check_mark:     |
+|                       | CT002.004 - Endereço da estação com CEP válido       | **Dado** que eu esteja na tela de cadastro de estações <br> **Quando** preencher o endereço da estação com CEP válido <br> **Então** o sistema deve auto-completar os demais campos com os dados referentes ao CEP |    :heavy_check_mark:    |
+| 003-Cadastro de Alertas | CT003.001-Cadastro de Alertas sem dados obrigatórios | **Dado** que eu esteja na tela de cadastro de alertas <br> **Quando** não preencher o nome e a condição (campos obrigatórios) <br> **Então** o sistema deve exibir mensagem de erro "Preencha os campos obrigatórios." |   :heavy_check_mark:     |
+|                       | CT003.002-Cadastro de Alertas com todos os dados válidos | **Dado** que eu esteja na tela de cadastro de alertas <br> **Quando** preencher o nome e a condição <br> **Então** o sistema deve exibir a mensagem "Alerta cadastrado com sucesso!" |     :heavy_check_mark:   |
+| 004-Cadastro de Parâmetros | CT004.001-Cadastro de Parâmetros sem dados obrigatórios | **Dado** que eu esteja na tela de cadastro de parâmetros <br> **Quando** não preencher o nome do parâmetro, o nome do json e a categoria (campos obrigatórios) <br> **Então** o sistema deve exibir mensagem de erro "Preencha os campos obrigatórios." |   :heavy_check_mark:     |
+|                       | CT004.002-Cadastro de Parâmetros com todos os dados válidos | **Dado** que eu esteja na tela de cadastro de parâmetros <br> **Quando** preencher o nome do parâmetro, o nome do json e a categoria <br> **Então** o sistema deve exibir a mensagem "Parâmetro cadastrado com sucesso!" |  :heavy_check_mark:      |
