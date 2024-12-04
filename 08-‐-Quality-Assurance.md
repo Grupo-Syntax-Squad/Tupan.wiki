@@ -26,7 +26,7 @@ A fórmula para calcular o percentual é:
 
 $$
 \
-\text{Percentual de Tarefas Concluídas} = \left( \frac{\text{Número de tarefas concluídas}}{\text{Total de Itens}} \right) \times 100
+\text{Percentual de Tarefas Concluídas} = \left( \frac{\text{Número de tarefas concluídas}}{\text{Total de tarefas}} \right) \times 100
 \
 $$
 
