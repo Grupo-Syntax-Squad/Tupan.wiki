@@ -15,10 +15,10 @@ Este documento estabelece os padrões e diretrizes para o processo de testes no 
 - Ferramentas e ambientes de teste configurados adequadamente.
 
 ### 11.2.2 Responsabilidade pela Criação
-A criação dos testes de integração é responsabilidade dos testadores, profissionais especializados em desenvolver e validar cenários de teste.
+A criação dos testes de integração é responsabilidade dos testadores, profissionais especializados em desenvolver e validar [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) forem definidos.
 
 ### 11.2.3 Cenários de testes
-- Os cenários de testes devem ser criados logo após a definição dos critérios de aceitação das User Stories.
+Os [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) devem ser criados logo após a definição dos critérios de aceitação das [User Story's](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/09%E2%80%90-User-Story's).
 
 ### 11.2.4 Ferramentas de teste
 As ferramentas de teste utilizadas para o frontend e backend são respectivamente:
@@ -26,19 +26,21 @@ As ferramentas de teste utilizadas para o frontend e backend são respectivament
 - Pytest
 
 ### 11.2.5 Ambiente de teste
-O ambiente de teste é configurado com o banco de dados devidamente preparado para ser populado pelos dados necessários durante a execução dos testes.
+O ambiente de teste é configurado com um banco de dados preparado especificamente para ser populado com os dados necessários durante a execução dos testes, garantindo um cenário adequado para validação das funcionalidades.
 
-### 11.2.6 Teste de Integração
-- Os testes de integração devem ser elaborados assim que os critérios de aceitação das User Stories e os cenários de testes forem definidos.
+### 11.2.6 Testes
+Os testes de integração devem ser elaborados na branch `develop` assim que os critérios de aceitação das [User Story's](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/09%E2%80%90-User-Story's) e os [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) forem definidos.
 
-> Os testes de integração precisam popular o banco de dados com dados específicos de cada cenário de testes, sendo responsabilidade do script de teste realizar a criação desses dados.
+Os testes de integração devem popular o banco de dados com dados específicos para cada cenário, sendo responsabilidade do script de teste criar esses dados. Para garantir um ambiente limpo entre os testes, existe uma fixture configurada para excluir os dados do banco ao final de cada execução, permitindo que o próximo teste insira as informações necessárias de forma isolada e controlada.
 
 ---
 
 ## 11.3 Execução dos Testes
 
 ### 11.3.1 Responsabilidade pela execução dos testes
-Os testes de integração serão executados por um pipeline de acionamento manual, esse acionamento deve ser feito pelos testadores.
+Os testes de integração serão realizados por meio de um pipeline com acionamento manual, que deverá ser executado pelos testadores. Esses testes devem ser executados exclusivamente na branch `develop`.
+
+Caso os testes passem sem nenhum erro o testador deve acionar o checkbox de que passou nos testes de integração que estará no [card da tarefa](#115-exemplo-de-card).
 
 ### 11.3.2 Comportamento em Caso de Falhas
 Quando uma falha for detectada:
@@ -63,10 +65,8 @@ Após as correções, os testes devem ser reexecutados para verificar se o probl
 #### Biblioteca Utilizada
 - **Pytest**: Framework para criação e execução dos testes.
 
-> Para os testes de integração existe uma fixture que a cada teste exclui os dados do banco de dados para que o próximo teste de integração insira os seus dados para o cenário de testes. 
-
 #### Estrutura de Diretórios
-Os testes de integração serão armazenados dentro de `./src/tupan/tests/integration`
+Os testes de integração serão armazenados dentro de `./src/tupan/tests/integration`.
 
 #### Exemplo de Estrutura:
 ```
@@ -96,7 +96,7 @@ Os testes de integração serão armazenados dentro de `./src/tupan/tests/integr
 - **Jest**: Framework para criação e execução dos testes.
 
 #### Estrutura de Diretórios
-Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpastas para escopos específicos.
+Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpastas para escopos específicos e uma pasta `ìntegration` contendo os testes de integração.
 
 #### Exemplo de Estrutura:
 
@@ -118,7 +118,7 @@ Os testes serão organizados em uma pasta dedicada dentro de `src`, com subpasta
 
 > **Nota**: Testes fora das subpastas abrangem múltiplos escopos.
 
-#### 11.4.3 Pipeline
+### 11.4.3 Pipeline
 
 A execução da pipeline dos testes de integração deve ser realizada manualmente através do GitHub.
 
@@ -184,3 +184,29 @@ jobs:
         docker stop postgres-db
         docker rm postgres-db
 ```
+
+## 11.5 Exemplo de card
+
+### Criação da tela de Dashboards
+
+### **_O que fazer_**:
+Criar a tela de exibição dos dashboards com as informações das estações.
+### **_Restrições_**: 
+Não exibir dashboards que não apresentem informações
+### **_Falha_**: 
+Se um dashboard não possui nenhum valor a exibir o mesmo deve ser ocultado da página
+### **_Conteúdo_**: 
+Dados das estações metereológicas.
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Aceitação_**:
+- [ ] Os dashboards devem apresentar informações de fácil leitura;
+- [ ] Legendas/títulos explicativos de cada dashboard exibido;
+- [x] Passou nos testes unitários
+- [x] Passou nos testes de integração
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+### **_Apoio_**:
+Não há material de apoio.
