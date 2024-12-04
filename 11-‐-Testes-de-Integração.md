@@ -2,20 +2,32 @@
 
 ## 11.1 Introdução
 
-Este documento estabelece os padrões e diretrizes para o processo de testes no projeto Tupan, abrangendo testes unitários e de integração.
+### 11.1.1 O que são os Testes de Software
+Os testes de software consistem em um conjunto de práticas destinadas a verificar, validar e avaliar a qualidade de um sistema ou aplicação. O objetivo principal é identificar defeitos ou inconsistências no software antes de sua entrega ao usuário final, assegurando que ele funcione conforme o esperado.
+
+De modo geral, os testes de software são classificados em três principais categorias:
+
+- **Testes Funcionais:** Verificam se o software atende aos requisitos especificados, validando funcionalidades específicas do sistema.
+- **Testes Não Funcionais:** Avaliam aspectos como desempenho, escalabilidade, usabilidade e segurança, que não estão diretamente ligados às funcionalidades, mas são cruciais para a qualidade geral do software.
+- **Testes de Manutenção:** Garantem que alterações no sistema, como correções de bugs ou melhorias, não introduzam novos problemas.
+
+Os testes podem ser realizados de forma automatizada, utilizando ferramentas específicas, ou manualmente, dependendo da complexidade e do contexto do projeto. Eles são aplicados em diversas etapas do ciclo de desenvolvimento, incluindo testes unitários (validam partes isoladas do código), testes de integração (verificam interações entre módulos), testes de sistema (analisam o sistema completo) e testes de aceitação (validação final com o cliente).
+
+### 11.1.2 Como e Quais Testes Serão Implementados no Projeto Tupan
+O projeto Tupan adotará tanto testes unitários quanto testes de integração. Este documento define padrões para a criação e execução dos testes, incluindo quem será responsável, quando os testes devem ser criados, os recursos necessários, os fluxos e as diretrizes para lidar com falhas, e as responsabilidades pela resolução de problemas.
 
 ---
 
 ## 11.2 Criação dos testes
 
-### 11.2.3 Recursos necessários para a criação dos testes de integração
+### 11.2.1 Recursos necessários para a criação dos testes de integração
 - Documentação detalhada dos requisitos.
 - Critérios de aceitação bem definidos.
-- Cenários de teste bem definidos.
+- Cenários de testes bem definidos.
 - Ferramentas e ambientes de teste configurados adequadamente.
 
 ### 11.2.2 Responsabilidade pela Criação
-A criação dos testes de integração é responsabilidade dos testadores, profissionais especializados em desenvolver e validar [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) forem definidos.
+A criação dos testes de integração é responsabilidade dos testadores, profissionais especializados em desenvolver e validar cenários de testes.
 
 ### 11.2.3 Cenários de testes
 Os [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) devem ser criados logo após a definição dos critérios de aceitação das [User Story's](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/09%E2%80%90-User-Story's).
@@ -31,7 +43,7 @@ O ambiente de teste é configurado com um banco de dados preparado especificamen
 ### 11.2.6 Testes
 Os testes de integração devem ser elaborados na branch `develop` assim que os critérios de aceitação das [User Story's](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/09%E2%80%90-User-Story's) e os [cenários de testes](https://github.com/Grupo-Syntax-Squad/Tupan/wiki/10-%E2%80%90-Cen%C3%A1rios-de-testes) forem definidos.
 
-Os testes de integração devem popular o banco de dados com dados específicos para cada cenário, sendo responsabilidade do script de teste criar esses dados. Para garantir um ambiente limpo entre os testes, existe uma fixture configurada para excluir os dados do banco ao final de cada execução, permitindo que o próximo teste insira as informações necessárias de forma isolada e controlada.
+Os testes de integração devem popular o banco de dados com dados específicos para cada cenário de testes, sendo responsabilidade do script de teste criar esses dados. Para garantir um ambiente limpo entre os testes, existe uma fixture configurada para excluir os dados do banco ao final de cada execução, permitindo que o próximo teste insira as informações necessárias de forma isolada e controlada.
 
 ---
 
